@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- 防缓存：确保访客始终看到最新文章 -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>一到冬天门锁就冻住、钥匙拧不动、门还关不严？6个让家门顺畅好开又保暖的小妙招 🚪 - 池帅の亦殿</title>
+<meta name="description" content="一到冬天门锁就冻住、钥匙拧不动、门还关不严？6个让家门顺畅好开又保暖的小妙招 🚪">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚪</text></svg>">
+
+<!-- 中文字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<style>
+/* ===== CSS Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== 主题变量 ===== */
+:root {
+  --pink: #ff8fab;
+  --pink-light: #ffb3c6;
+  --pink-pale: #fff0f5;
+  --pink-deep: #e85d8a;
+  --purple: #c77dff;
+  --purple-light: #e0aaff;
+  --purple-pale: #f8f0ff;
+  --text: #4a4063;
+  --text-light: #7c6f9f;
+  --text-muted: #b0a8c8;
+  --bg: #fdf4ff;
+  --card: #ffffff;
+  --border: #f0d9ff;
+  --radius: 18px;
+  --radius-sm: 10px;
+}
+
+[data-theme="dark"] {
+  --text: #e2d9f3;
+  --text-light: #c4b5e0;
+  --text-muted: #8b7aaf;
+  --bg: #1a1225;
+  --card: #241a34;
+  --border: #3d2d5a;
+  --pink-pale: #2d1a2e;
+  --purple-pale: #201630;
+}
+
+body {
+  font-family: 'Noto Serif SC', 'SimSun', 'STSong', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  transition: background 0.3s, color 0.3s;
+  padding-top: 64px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== 导航栏 ===== */
+.nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--border);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 64px;
+}
+
+[data-theme="dark"] .nav {
+  background: rgba(26, 18, 37, 0.92);
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-decoration: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nav-back {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-back:hover {
+  background: var(--pink-pale);
+}
+
+#dark-toggle {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+  color: var(--text-light);
+}
+
+#dark-toggle:hover {
+  background: var(--pink-pale);
+}
+
+/* ===== 文章容器（核心修复：确保居中）===== */
+.post-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.post-container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.post-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 2rem 0;
+}
+
+.post-cover {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.post-title {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  background: linear-gradient(135deg, var(--pink-deep), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.4;
+}
+
+.post-meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.post-meta span {
+  margin: 0 0.5rem;
+}
+
+.post-tags {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+.tag {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.2rem 0.7rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+/* ===== 文章正文 ===== */
+.post-body {
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+  line-height: 2;
+}
+
+.post-body h1,
+.post-body h2,
+.post-body h3,
+.post-body h4 {
+  color: var(--pink-deep);
+  margin: 1.8rem 0 1rem;
+  line-height: 1.4;
+}
+
+.post-body h1 { font-size: 1.6rem; }
+.post-body h2 { font-size: 1.4rem; }
+.post-body h3 { font-size: 1.2rem; }
+
+.post-body p {
+  margin-bottom: 1.2rem;
+  line-height: 2;
+}
+
+.post-body ul,
+.post-body ol {
+  margin: 0 0 1.2rem 1.5rem;
+  padding-left: 0.5rem;
+}
+
+.post-body li {
+  margin-bottom: 0.6rem;
+  line-height: 1.8;
+}
+
+.post-body code:not(pre code) {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.post-body pre {
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.2rem;
+  overflow-x: auto;
+  padding: 1.2rem;
+  background: #282c34;
+}
+
+.post-body blockquote {
+  border-left: 3px solid var(--pink-light);
+  padding: 0.8rem 1.2rem;
+  color: var(--text-light);
+  font-style: italic;
+  margin-bottom: 1.2rem;
+  background: var(--pink-pale);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.2rem;
+  font-size: 0.92rem;
+}
+
+.post-body th {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+.post-body td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-body img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.post-body a {
+  color: var(--pink-deep);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--pink-light);
+  transition: all 0.2s;
+}
+
+.post-body a:hover {
+  color: var(--purple);
+  border-bottom-color: var(--purple);
+}
+
+/* ===== 分享栏 ===== */
+.share-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 1.2rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  margin-bottom: 2rem;
+}
+
+.share-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.3rem;
+}
+
+.share-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.share-btn:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+
+.share-btn.wx { background: #07c160; color: #fff; }
+.share-btn.qq { background: #12b7f5; color: #fff; }
+.share-btn.wb { background: #e6162d; color: #fff; }
+.share-btn.cp { background: var(--purple-pale); color: var(--purple); }
+
+/* ===== 返回首页 ===== */
+.back-home {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.back-home a {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.back-home a:hover {
+  opacity: 0.85;
+}
+
+/* ===== 粒子背景 ===== */
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.post-wrapper {
+  position: relative;
+  z-index: 1;
+}
+</style>
+
+    <style>
+    /* ===== TOC (文章目录) ===== */
+    .toc-box {
+      background: var(--pink-pale, #fff0f5);
+      border-radius: 10px;
+      border: 1.5px solid var(--border, #f0d9ff);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .toc-title {
+      font-weight: 700;
+      color: var(--pink-deep, #e85d8a);
+      margin-bottom: 0.6rem;
+      font-size: 0.92rem;
+    }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+    }
+    .toc-list li { line-height: 2; }
+    .toc-list a {
+      color: var(--text-light, #7c6f9f);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      display: block;
+      transition: all 0.15s;
+    }
+    .toc-list a:hover {
+      color: var(--pink-deep, #e85d8a);
+      background: rgba(255, 143, 171, 0.1);
+    }
+    .toc-list .toc-h3 {
+      padding-left: 1.2rem;
+      font-size: 0.84rem;
+    }
+    </style>
+
+    <style>
+    /* ===== 回到顶部按钮 ===== */
+    #back-to-top {
+      position:fixed;bottom:2rem;right:2rem;z-index:999;
+      width:48px;height:48px;border-radius:50%;
+      background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;border:none;cursor:pointer;font-size:1.3rem;
+      box-shadow:0 4px 16px rgba(200,100,200,.35);
+      opacity:0;transform:translateY(20px);
+      transition:all .3s ease;
+      pointer-events:none;
+      display:flex;align-items:center;justify-content:center;
+    }
+    #back-to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+    #back-to-top:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 8px 24px rgba(200,100,200,.5)}
+    
+    /* ===== 阅读统计 ===== */
+    .reading-stats {
+      display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;
+      font-size:.85rem;color:var(--text-muted);margin-bottom:1.2rem;
+      padding:0.6rem 0;border-bottom:1px dashed var(--border);
+    }
+    .reading-stats span{display:flex;align-items:center;gap:.3rem}
+    
+    /* ===== 图片懒加载 ===== */
+    .post-body img.lazy-img{opacity:0;transition:opacity .4s ease;min-height:80px;background:linear-gradient(135deg,var(--pink-pale),var(--purple-pale));border-radius:12px}
+    .post-body img.lazy-loaded{opacity:1;background:none;min-height:auto}
+    
+    /* ===== 评论/留言区 ===== */
+    .comment-section {
+      background:var(--card);border-radius:var(--radius);
+      border:1.5px solid var(--border);
+      box-shadow:0 8px 32px rgba(200,100,200,.12);
+      padding:1.8rem;margin-bottom:2rem;
+    }
+    .comment-section h3{color:var(--pink-deep);margin-bottom:1rem;font-size:1.1rem}
+    .comment-form{display:flex;flex-direction:column;gap:.8rem}
+    .comment-form input[type="text"],
+    .comment-form textarea{
+      width:100%;padding:.8rem 1rem;border:1.5px solid var(--border);
+      border-radius:10px;font-size:.9rem;
+      font-family:inherit;color:var(--text);
+      background:var(--bg);transition:border-color .2s;
+    }
+    .comment-form input[type="text"]:focus,
+    .comment-form textarea:focus{
+      outline:none;border-color:var(--pink);
+    }
+    .comment-form textarea{min-height:100px;resize:vertical}
+    .comment-submit{
+      align-self:flex-end;padding:.6rem 1.5rem;border:none;
+      border-radius:20px;background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;
+      transition:opacity .2s;
+    }
+    .comment-submit:hover{opacity:.85}
+    .comment-notice{font-size:.78rem;color:var(--text-muted);text-align:center}
+    .comment-item{
+      padding:1rem 0;border-bottom:1px dashed var(--border);
+    }
+    .comment-item:last-child{border-bottom:none}
+    .c-name{font-weight:700;color:var(--text);font-size:.9rem}
+    .c-time{font-weight:400;color:var(--text-muted);font-size:.78rem;margin-left:.5rem}
+    .c-text{color:var(--text-light);font-size:.88rem;margin-top:.3rem;line-height:1.7}
+    .honeypot{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+    .comment-list{margin-top:1rem}
+    .backup-btn{
+      position:fixed;bottom:7rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .backup-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    .to-start-btn{
+      position:fixed;bottom:12rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .to-start-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    </style>
+
+
+</head>
+<body>
+
+<!-- 粒子背景 -->
+<canvas id="particles"></canvas>
+
+<!-- 导航 -->
+<nav class="nav">
+  <a href="../" class="nav-logo">池帅の亦殿 🌸</a>
+  <div class="nav-actions">
+    <a href="../" class="nav-back">← 返回首页</a>
+    <button id="dark-toggle" onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<!-- 文章 -->
+<div class="post-wrapper">
+  <div class="post-container">
+    <div class="post-header">
+      <div class="post-cover">🚪</div>
+      <h1 class="post-title">一到冬天门锁就冻住、钥匙拧不动、门还关不严？6个让家门顺畅好开又保暖的小妙招 🚪</h1>
+      <div class="post-meta">
+        <span>📅 2026-11-29</span>
+        <span>📂 生活常识</span>
+      </div>
+      <div class="post-tags" id="post-tags"></div>
+    </div>
+  
+    
+    <!-- TOC 文章目录 -->
+    <div class="toc-box" id="toc-box">
+      <div class="toc-title">📋 文章目录</div>
+                    <ul class="toc-list" id="toc-list">
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E4%B8%80%EF%BC%9A%E5%85%88%E5%88%86%E6%B8%85%E3%80%8C%E5%86%BB%E4%BD%8F%E3%80%8D%E5%92%8C%E3%80%8C%E5%8D%A1%E4%BD%8F%E3%80%8D%EF%BC%8C%E5%88%AB%E4%B8%8A%E6%9D%A5%E5%B0%B1%E7%A1%AC%E6%8B%A7">妙招一：先分清「冻住」和「卡住」，别上来就硬拧</a></li>
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E4%BA%8C%EF%BC%9A%E9%94%81%E8%8A%AF%E7%BB%93%E5%86%B0%EF%BC%8C%E7%94%A8%E6%B8%A9%E5%92%8C%E9%99%A4%E5%86%B0%EF%BC%8C%E5%8D%83%E4%B8%87%E5%88%AB%E7%81%8C%E5%BC%80%E6%B0%B4">妙招二：锁芯结冰，用温和除冰，千万别灌开水</a></li>
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E4%B8%89%EF%BC%9A%E9%92%A5%E5%8C%99%E6%8F%92%E5%BE%97%E8%BF%9B%E5%8D%B4%E6%8B%A7%E4%B8%8D%E5%8A%A8%EF%BC%8C%E7%94%A8%E9%93%85%E7%AC%94%E8%8A%AF%E5%81%9A%E5%B9%B2%E6%B6%A6%E6%BB%91">妙招三：钥匙插得进却拧不动，用铅笔芯做干润滑</a></li>
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E5%9B%9B%EF%BC%9A%E9%97%A8%E5%85%B3%E4%B8%8D%E4%B8%A5%E3%80%81%E9%97%A8%E5%8F%A3%E6%BC%8F%E9%A3%8E%EF%BC%8C%E5%85%88%E6%9F%A5%E5%AF%86%E5%B0%81%E6%9D%A1%E5%92%8C%E9%97%A8%E6%A1%86">妙招四：门关不严、门口漏风，先查密封条和门框</a></li>
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E4%BA%94%EF%BC%9A%E9%97%A8%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%AD%AA%E3%80%81%E5%90%88%E9%A1%B5%E5%90%B1%E5%91%80%E5%93%8D%EF%BC%8C%E6%8B%A7%E7%B4%A7%E5%92%8C%E6%B6%A6%E6%BB%91%E4%B8%80%E8%B5%B7%E5%81%9A">妙招五：门越用越歪、合页吱呀响，拧紧和润滑一起做</a></li>
+<li><a href="#h-%E5%A6%99%E6%8B%9B%E5%85%AD%EF%BC%9A%E6%99%BA%E8%83%BD%E9%94%81%E5%86%AC%E5%A4%A9%E6%8E%89%E7%94%B5%E3%80%81%E6%8C%87%E7%BA%B9%E5%A4%B1%E7%81%B5%EF%BC%8C%E6%8F%90%E5%89%8D%E5%81%9A%E8%BF%99%E5%87%A0%E4%BB%B6%E4%BA%8B">妙招六：智能锁冬天掉电、指纹失灵，提前做这几件事</a></li>
+<li><a href="#h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E">写在最后</a></li>
+
+    </div>    <!-- 阅读统计 -->
+    <div class="reading-stats" id="reading-stats">
+      <span>📝 字数：<strong id="word-count">2,660</strong></span>
+      <span>⏱ 阅读：<strong id="read-time">约 9 分钟</strong></span>
+    </div>
+<div class="post-body" id="post-body">
+<p>一到冬天，很多人家门口都会上演同样的戏码：早上出门，钥匙插进锁孔却怎么也拧不动；晚上回家，站在门外哈着气搓手，折腾十几分钟才把门打开；好不容易进屋，门缝里还一个劲儿往里灌冷风。不少人第一反应是“锁坏了”“该换门了”，其实大部分情况只是低温、水汽和使用习惯在作怪。今天就把冬天入户门最常见的毛病拆开说，分享6个能让门锁顺畅好开、门口不再漏风的小妙招，从机械锁到智能锁都用得上。</p>
+<p><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=1000&q=80" alt="带门廊的住宅入户门" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E4%B8%80%EF%BC%9A%E5%85%88%E5%88%86%E6%B8%85%E3%80%8C%E5%86%BB%E4%BD%8F%E3%80%8D%E5%92%8C%E3%80%8C%E5%8D%A1%E4%BD%8F%E3%80%8D%EF%BC%8C%E5%88%AB%E4%B8%8A%E6%9D%A5%E5%B0%B1%E7%A1%AC%E6%8B%A7">妙招一：先分清「冻住」和「卡住」，别上来就硬拧</h2>
+<p>遇到钥匙拧不动，第一步不是加大力气，而是判断到底是哪种情况。如果钥匙能顺利插到底，但转动时像被什么东西顶住，多半是锁芯内部结冰或有异物；如果钥匙插到一半就进不去，或者插进去后转动发涩、时好时坏，更可能是钥匙磨损、锁芯缺润滑或锁舌没回位；如果是门把手能转动、门却推不开，那问题通常在锁舌和门框锁孔的对齐上。</p>
+<p>判断清楚再动手，能避免很多损伤。钥匙插在锁孔里用蛮力硬拧，最容易把钥匙拧断在锁芯里，本来十分钟能解决的事，最后得请锁匠上门。尤其是晚上温度低、手上没知觉的时候，越着急越容易用力过猛。正确做法是：先轻轻试着插入和转动，感觉有阻力就停下来，用手掌贴着锁芯捂一两分钟，让体温把薄冰化开，再试一次。</p>
+<p>另外要留意“门没关严”的假故障：冬天穿得厚，手上戴着皮手套或棉手套，关门时力气和角度都和平时不一样，门看着关上了，其实锁舌只搭在门框边缘。这种情况只要把门往里轻推一下再松手，听锁舌“咔哒”一声完全进入锁孔，就能正常开启了。</p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E4%BA%8C%EF%BC%9A%E9%94%81%E8%8A%AF%E7%BB%93%E5%86%B0%EF%BC%8C%E7%94%A8%E6%B8%A9%E5%92%8C%E9%99%A4%E5%86%B0%EF%BC%8C%E5%8D%83%E4%B8%87%E5%88%AB%E7%81%8C%E5%BC%80%E6%B0%B4">妙招二：锁芯结冰，用温和除冰，千万别灌开水</h2>
+<p>北方或者朝北的入户门，夜里温度低、白天雪水融化又往锁孔里渗，锁芯里的水珠冻结后就会把弹子卡住。处理这种问题，温度要“慢慢给”，不能“猛地烫”。</p>
+<p>优先用专门的锁具除冰喷剂或医用酒精，对着锁孔喷几下，等十几秒让冰融化，再轻轻插入钥匙转动。家里没有喷剂，可以用干净毛巾蘸温水，敷在门锁面板和锁孔位置两三分钟，反复一两次，冰层软化后再试钥匙。钥匙孔周围如果有明显冰壳，可以先用塑料卡片轻轻刮掉表面的冰，别用金属硬物去捅。</p>
+<p>最不推荐的做法是直接往锁孔里倒开水。开水确实能立刻化冰，但很容易顺着锁孔流进锁体和门内，遇到低温会冻得更结实，下次更难开；冷热骤变还可能让锁芯里的塑料件、密封圈变形。同样不建议用打火机烤锁孔，局部高温可能烫坏锁芯和门漆，也存在安全隐患。化开之后，记得用干布把锁孔周围的水渍擦干，防止夜里再次结冰。</p>
+<p><img src="https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=1000&q=80" alt="住宅门前的小路与入口" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E4%B8%89%EF%BC%9A%E9%92%A5%E5%8C%99%E6%8F%92%E5%BE%97%E8%BF%9B%E5%8D%B4%E6%8B%A7%E4%B8%8D%E5%8A%A8%EF%BC%8C%E7%94%A8%E9%93%85%E7%AC%94%E8%8A%AF%E5%81%9A%E5%B9%B2%E6%B6%A6%E6%BB%91">妙招三：钥匙插得进却拧不动，用铅笔芯做干润滑</h2>
+<p>如果排除了结冰，钥匙还是发涩、拧起来费劲，最常见的原因是锁芯里面缺润滑，或者钥匙齿被磨得不够利落。很多人顺手往锁孔里滴点食用油、缝纫机油，当时确实变顺滑，但这种油会黏住灰尘和金属屑，时间一长在锁芯里形成油泥，反而更容易卡住，还会把钥匙齿染得黑乎乎。</p>
+<p>更安全的方法是“干润滑”：拿一支普通铅笔，在笔芯上涂几下钥匙齿的两面，再把钥匙插进锁孔来回插拔、轻轻转动几次，让石墨粉附着在锁芯内部。石墨本身就是固体润滑剂，不会粘灰，也不会像油那样结冰变稠。家里没有铅笔，也可以用锁具专用的石墨润滑粉，按说明往锁孔里少量喷入即可。</p>
+<p>钥匙本身也要检查：如果齿口已经磨得发亮、边缘圆滑，或者钥匙弯了、断了半截在锁孔里，光润滑解决不了问题，最好拿着原钥匙去配一把新的。备用钥匙别一直扔在车里或办公室，冬天随身带一把在贴身口袋里，体温能让它保持干燥，关键时刻不至于被冻住的钥匙耽误事。</p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E5%9B%9B%EF%BC%9A%E9%97%A8%E5%85%B3%E4%B8%8D%E4%B8%A5%E3%80%81%E9%97%A8%E5%8F%A3%E6%BC%8F%E9%A3%8E%EF%BC%8C%E5%85%88%E6%9F%A5%E5%AF%86%E5%B0%81%E6%9D%A1%E5%92%8C%E9%97%A8%E6%A1%86">妙招四：门关不严、门口漏风，先查密封条和门框</h2>
+<p>门锁好开只是一半，门关得严才是冬天的舒适关键。站在关好的门边，如果手背能明显感到有风灌进来，或者门缝能看到细细一条亮光，热量就会顺着这些缝隙跑掉，空调和暖气白开不少。</p>
+<p>先检查门框上的密封条。老小区的入户门用了十几年，橡胶条常常已经硬化、收缩甚至脱落，用手一按就掉渣。这种时候不用换门，买一卷自粘型门缝密封条，把旧条撕干净，沿着门框贴一圈，边角处压实即可；如果是门底漏风，可以加装门底密封条或自动升降挡风条，关门时自动降下、开门时不刮地面。贴之前记得用酒精把门框擦干净、彻底晾干，否则低温下很容易翘边。</p>
+<p>再看看门框有没有变形。冬天室内外温差大，门扇和门框材料热胀冷缩，加上墙体轻微沉降，会让锁舌和锁孔对不上，表现为“要用力推着门才能锁上”。这种情况可以先松开合页螺丝，把门扇位置微调一两毫米再拧紧；如果门框已经明显歪斜，建议请师傅上门校正，别自己用撬棍硬掰。临时应急，可以在门缝处塞一条卷起的毛巾挡风，但千万别塞太厚，免得门关不上反而更危险。</p>
+<p><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1000&q=80" alt="室内门框与入户空间" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E4%BA%94%EF%BC%9A%E9%97%A8%E8%B6%8A%E7%94%A8%E8%B6%8A%E6%AD%AA%E3%80%81%E5%90%88%E9%A1%B5%E5%90%B1%E5%91%80%E5%93%8D%EF%BC%8C%E6%8B%A7%E7%B4%A7%E5%92%8C%E6%B6%A6%E6%BB%91%E4%B8%80%E8%B5%B7%E5%81%9A">妙招五：门越用越歪、合页吱呀响，拧紧和润滑一起做</h2>
+<p>很多人只在门锁出问题时才检查门，其实合页才是“门下垂”的隐形原因。一扇门用久了，合页螺丝会因为反复开关慢慢松动，门扇一点点往下坠，先是关门时下角蹭地，接着锁舌对不上锁孔，最后钥匙拧得动也开不了门。冬天空气干、金属件收缩，异响和卡顿会更明显。</p>
+<p>处理起来不复杂：先准备一把合适的螺丝刀，把三个合页上的螺丝逐颗拧紧。如果螺丝孔已经滑丝，拧上去还是晃，可以往孔里塞几根牙签或一小团铜丝，再重新拧入；承重大的门最好直接换成更长的膨胀螺丝。拧紧后开着门观察门缝是否上下均匀，如果上宽下窄，说明仍有下垂，需要请师傅调整。</p>
+<p>合页发出“吱呀”声时，不要往缝隙里浇食用油。可以在合页轴心滴一两滴缝纫机油或专用的门锁润滑剂，然后反复开关门十几次，让油渗进去，再用干布把溢出来的油擦干净。记住“少量多次”，油多了会滴到地面，既弄脏地板也容易打滑。顺手把门上的防撞条、门吸也检查一遍，松动的门吸在冬天冷风里被吹得乱晃，时间久了也会把门扇顶歪。</p>
+<h2 id="h-%E5%A6%99%E6%8B%9B%E5%85%AD%EF%BC%9A%E6%99%BA%E8%83%BD%E9%94%81%E5%86%AC%E5%A4%A9%E6%8E%89%E7%94%B5%E3%80%81%E6%8C%87%E7%BA%B9%E5%A4%B1%E7%81%B5%EF%BC%8C%E6%8F%90%E5%89%8D%E5%81%9A%E8%BF%99%E5%87%A0%E4%BB%B6%E4%BA%8B">妙招六：智能锁冬天掉电、指纹失灵，提前做这几件事</h2>
+<p>用智能锁的家庭，冬天遇到的麻烦往往是另一种：指纹怎么按都识别失败、密码键盘反应迟钝、门锁提示电量不足，甚至在低温里直接“装死”。多数智能锁用的是碱性电池，低温下电池容量会明显下降，低温加上频繁唤醒，电量掉得比夏天快得多。</p>
+<p>入冬前先做一次电池保养：打开电池盖检查电量，低于一半就直接换整套新电池，别等到提示报警才换，更不要把新旧电池混着用。换电池时记下型号，家里常备一套，过年回老家或长时间外出前也顺手检查一下。智能锁屏幕和指纹采集区容易沾上汗渍、护手霜和灰尘，冬天手干脱皮时识别率也会下降，可以用微湿的软布擦干净采集区，再把手掌搓热、让手指皮肤恢复一点湿度后重试。</p>
+<p>最关键的一条：无论智能锁多可靠，都不要把机械钥匙锁在屋里。把应急钥匙放在可信的亲友家，或者随身携带，别和门卡、门禁卡一起放在包里最外层。指纹连续失败时，改用密码或机械钥匙开门，别反复按到电池耗光。如果门锁出现电机异响、自动反复上锁、屏幕忽明忽暗等异常，先换电池再观察，仍不正常就联系售后，别自己拆电路板。</p>
+<h2 id="h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E">写在最后</h2>
+<p>把上面的办法串起来，其实就是一套简单的“冬季门口维护流程”：先分清冻住还是卡住，温和除冰不用开水；锁芯发涩用铅笔芯干润滑，别乱滴油；门缝漏风就换密封条，门下垂先紧合页；智能锁提前换电池，应急钥匙随身带。花一个周末的十分钟检查一遍，整个冬天进出家门都省心。</p>
+<p>今晚回家不妨先做两件小事：用手背贴着门缝感受一下有没有风，再用铅笔芯在备用钥匙上涂一涂。小动作花不了几分钟，却能避免冬天最尴尬的那几分钟——站在自家门口，怎么也打不开门。</p>
+
+<div class="share-bar">
+      <span class="share-label">分享到：</span>
+      <button class="share-btn wx" onclick="shareWX()" title="微信分享">💬</button>
+      <button class="share-btn qq" onclick="shareQQ()" title="QQ分享">🐧</button>
+      <button class="share-btn wb" onclick="shareWB()" title="微博分享">📢</button>
+      <button class="share-btn cp" onclick="copyLink()" title="复制链接">🔗</button>
+    </div>
+  
+    <!-- 留言区 -->
+    <div class="comment-section" id="comment-section">
+      <h3>💬 留言区</h3>
+      <div class="comment-form" id="comment-form">
+        <div class="honeypot" aria-hidden="true">
+          <label>网站</label><input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="text" id="c-name" placeholder="你的昵称（必填）" maxlength="30" required>
+        <textarea id="c-text" placeholder="写点什么吧..." maxlength="1000" required></textarea>
+        <button class="comment-submit" onclick="submitComment()">✨ 发布留言</button>
+        <div class="comment-notice">📌 留言会保存在本地浏览器中，仅你可见</div>
+      </div>
+      <div class="comment-list" id="comment-list"></div>
+    </div>
+
+    <div class="back-home" id="back-home">
+      <a href="../">← 返回首页 池帅の亦殿</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ======================== 粒子背景 ========================
+(function(){
+  var canvas = document.getElementById('particles');
+  var ctx = canvas.getContext('2d');
+  var particles = [];
+  var W, H;
+  
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  
+  var SYMBOLS = ['🌸','✨','💖','🌙','⭐','🎀','🍃','💫'];
+  
+  function createParticle(){
+    return {
+      x: Math.random() * W,
+      y: H + 20,
+      symbol: SYMBOLS[Math.floor(Math.random() * SYMBOLS.length)],
+      size: 12 + Math.random() * 18,
+      speed: 0.3 + Math.random() * 0.8,
+      drift: (Math.random() - 0.5) * 0.5,
+      opacity: 0.3 + Math.random() * 0.5,
+      rotation: Math.random() * 360,
+      rotSpeed: (Math.random() - 0.5) * 2
+    };
+  }
+  
+  for(var i = 0; i < 25; i++) particles.push(createParticle());
+  
+  function animate(){
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(function(p){
+      ctx.save();
+      ctx.globalAlpha = p.opacity;
+      ctx.font = p.size + 'px serif';
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation * Math.PI / 180);
+      ctx.fillText(p.symbol, 0, 0);
+      ctx.restore();
+      p.y -= p.speed;
+      p.x += p.drift;
+      p.rotation += p.rotSpeed;
+      if(p.y < -30) Object.assign(p, createParticle());
+    });
+    if(Math.random() < 0.02 && particles.length < 30) particles.push(createParticle());
+    if(particles.length > 30) particles.shift();
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+// ======================== 暗黑模式 ========================
+function toggleDark(){
+  var html = document.documentElement;
+  var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('blog_theme', next);
+}
+(function(){
+  var saved = localStorage.getItem('blog_theme');
+  if(saved) document.documentElement.setAttribute('data-theme', saved);
+})();
+
+// ======================== 分享功能 ========================
+function shareWX(){
+  var qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+  var modal = document.getElementById('wx-share-modal');
+  if(!modal){
+    modal = document.createElement('div');
+    modal.id = 'wx-share-modal';
+    modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:9999;';
+    modal.innerHTML = '<div style="background:#fff;border-radius:16px;padding:2rem;text-align:center;max-width:280px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,.3);">'
+      + '<div style="font-size:2rem;margin-bottom:.5rem">💬</div>'
+      + '<h3 style="color:#07c160;margin-bottom:1rem;font-size:1.1rem">微信扫码分享</h3>'
+      + '<img id="wx-share-qr" style="width:180px;height:180px;border-radius:8px;border:2px solid #eee;" />'
+      + '<p style="margin-top:1rem;color:#888;font-size:.85rem;line-height:1.6">打开微信扫一扫<br>即可分享给好友或朋友圈</p>'
+      + '<button onclick="document.getElementById(\'wx-share-modal\').style.display=\'none\'" style="margin-top:1rem;padding:.5rem 1.5rem;background:#07c160;color:#fff;border:none;border-radius:20px;cursor:pointer;font-size:.9rem">关闭</button>'
+      + '</div>';
+    modal.onclick = function(e){ if(e.target===modal) modal.style.display='none'; };
+    document.body.appendChild(modal);
+  }
+  document.getElementById('wx-share-qr').src = qrUrl;
+  modal.style.display = 'flex';
+}
+function shareQQ(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + url + '&title=' + title + '&summary=&site=%E6%B1%A0%E5%B8%85%E3%81%AE%E4%BA%A6%E6%AE%BF', '_blank', 'width=700,height=600');
+}
+function shareWB(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://service.weibo.com/share/share.php?url=' + url + '&title=' + title + '&language=zh_cn', '_blank', 'width=700,height=550');
+}
+function copyLink(){
+  var url = location.origin + location.pathname;
+  var btn = (event && event.currentTarget) || null;
+  function showToast(){
+    if(btn){ var orig=btn.innerHTML; btn.innerHTML='✅'; btn.style.background='#4caf50'; setTimeout(function(){ btn.innerHTML=orig; btn.style.background=''; },2000); }
+    var t=document.createElement('div');
+    t.textContent='🔗 链接已复制！';
+    t.style.cssText='position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.78);color:#fff;padding:.6rem 1.5rem;border-radius:20px;font-size:.9rem;z-index:9999;pointer-events:none;';
+    document.body.appendChild(t);
+    setTimeout(function(){ t.remove(); },2500);
+  }
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(url).then(showToast).catch(function(){
+      try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+    });
+  } else {
+    try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+  }
+}
+
+// ======================== 代码高亮 ========================
+window.addEventListener('DOMContentLoaded', function(){
+  if(typeof hljs !== 'undefined'){
+    document.querySelectorAll('pre code').forEach(function(b){
+      try{ hljs.highlightElement(b); }catch(e){}
+    });
+  }
+  buildTOC_legacy();
+});
+</script>
+
+<script>
+document.getElementById("post-tags").innerHTML = ["冬季养护", "门锁维护", "居家安全", "生活小技巧"].map(function(t) {
+  return '<span class="tag">' + t + '</span>';
+}).join("");
+</script>
+
+<script>
+// ======================== 文章目录 TOC ========================
+    function buildTOC_legacy() { // 动态重建 TOC - 已修复
+      var body = document.getElementById('post-body');
+      if (!body) return;
+      var headings = body.querySelectorAll('h2, h3');
+      var tocBox = document.getElementById('toc-box');
+      var tocList = document.getElementById('toc-list');
+      if (headings.length < 2) {
+        if (tocBox) tocBox.style.display = 'none';
+        return;
+      }
+      if (tocBox) tocBox.style.display = 'block';
+      tocList.innerHTML = '';
+      for (var i = 0; i < headings.length; i++) {
+        var h = headings[i];
+        var level = h.tagName === 'H3' ? 'toc-h3' : '';
+        var li = document.createElement('li');
+        if (level) li.className = level;
+        var a = document.createElement('a');
+        // 自动生成 ID：如果标题没有 id，从文本内容生成
+        var headingId = h.id;
+        if (!headingId) {
+          headingId = h.textContent.replace(/[^\w\u4e00-\u9fff]/g, '').substring(0, 50);
+          h.id = headingId;
+        }
+        a.href = '#' + headingId;
+        a.textContent = h.textContent;
+        a.onclick = function(e) {
+          e.preventDefault();
+          var targetId = this.getAttribute('href').slice(1);
+          var el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({behavior: 'smooth'});
+          return false;
+        };
+        li.appendChild(a);
+        tocList.appendChild(li);
+      }
+    }
+    
+    // TOC已改为静态HTML
+</script>
+
+<script>
+// ======================== 回到顶部 ========================
+(function backToTop(){
+  var btn = document.getElementById('back-to-top');
+  if(!btn) return;
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      requestAnimationFrame(function(){
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        if(y > 400){ btn.classList.add('show'); }
+        else { btn.classList.remove('show'); }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+})();
+function scrollToTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+
+// ======================== 图片懒加载 ========================
+(function lazyLoadImgs(){
+  if(!('IntersectionObserver' in window)) return;
+  var imgs = document.querySelectorAll('.post-body img:not(.lazy-img):not(.lazy-loaded)');
+  imgs.forEach(function(img){
+    if(img.src && !img.loading){
+      img.classList.add('lazy-img');
+      img.setAttribute('loading','lazy');
+    }
+  });
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var img = entry.target;
+        if(img.dataset.src){
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+        }
+        img.classList.add('lazy-loaded');
+        img.classList.remove('lazy-img');
+        observer.unobserve(img);
+      }
+    });
+  },{rootMargin:'200px'});
+  document.querySelectorAll('.post-body img[data-src]').forEach(function(img){
+    observer.observe(img);
+  });
+  document.querySelectorAll('.post-body img').forEach(function(img){
+    img.setAttribute('loading','lazy');
+    if(!img.complete){ img.classList.add('lazy-img'); }
+    img.addEventListener('load',function(){ img.classList.add('lazy-loaded'); });
+    if(img.complete){ img.classList.add('lazy-loaded'); }
+  });
+})();
+
+// ======================== 评论/留言系统 ========================
+(function loadComments(){
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var list = document.getElementById('comment-list');
+  if(!list) return;
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var html = '';
+  comments.forEach(function(c){
+    html += '<div class="comment-item"><div class="c-name">' +
+      escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+      '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+  });
+  list.innerHTML = html;
+})();
+
+function submitComment(){
+  var nameEl = document.getElementById('c-name');
+  var textEl = document.getElementById('c-text');
+  var hpEl = document.getElementById('hp-website');
+  if(!nameEl || !textEl) return;
+  if(hpEl && hpEl.value.trim() !== ''){ alert('留言失败，请重试'); return; }
+  var name = nameEl.value.trim();
+  var text = textEl.value.trim();
+  if(!name){ alert('请输入昵称'); nameEl.focus(); return; }
+  if(!text){ alert('请输入留言内容'); textEl.focus(); return; }
+  if(text.length > 1000){ alert('留言内容过长，请控制在1000字以内'); return; }
+  var spamWords = /广告|推广|加微信|加QQ|赚钱|兼职|代购|http|www\./i;
+  if(spamWords.test(text)){ alert('留言内容包含敏感词，请修改后重试'); return; }
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var now = new Date();
+  var timeStr = now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate())+' '+
+                pad(now.getHours())+':'+pad(now.getMinutes());
+  comments.push({name:name, text:text, time:timeStr});
+  localStorage.setItem(key, JSON.stringify(comments));
+  nameEl.value = '';
+  textEl.value = '';
+  var list = document.getElementById('comment-list');
+  if(list){
+    var html2 = '';
+    comments.forEach(function(c){
+      html2 += '<div class="comment-item"><div class="c-name">' +
+        escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+        '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+    });
+    list.innerHTML = html2;
+  }
+  alert('留言已保存');
+}
+
+function pad(n){ return n < 10 ? '0' + n : '' + n; }
+function escapeHtml(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+// ======================== 全站备份导出 ========================
+function exportBackup(){
+  try{
+    var data = {
+      title: document.title,
+      url: window.location.href,
+      content: document.getElementById('post-body') ? document.getElementById('post-body').innerHTML : '',
+      timestamp: new Date().toISOString(),
+      comments: JSON.parse(localStorage.getItem('blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'))) || '[]')
+    };
+    var blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'backup_' + new Date().toISOString().slice(0,10) + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    alert('当前文章备份已导出');
+  } catch(e){ alert('导出失败: ' + e.message); }
+}
+</script>
+
+
+    <!-- 回到顶部 -->
+    <button id="back-to-top" title="回到顶部" onclick="scrollToTop()">⬆</button>
+
+    <!-- 返回文首 -->
+    <button class="to-start-btn" onclick="scrollToTop()" title="返回文章开始">🔝 返回文首</button>
+
+    <!-- 备份按钮 -->
+    <button class="backup-btn" onclick="exportBackup()" title="一键导出全站内容">💾 导出备份</button>
+
+
+</body>
+</html>
