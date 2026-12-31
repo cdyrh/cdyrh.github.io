@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- 防缓存：确保访客始终看到最新文章 -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>年底手机相册爆满、找张老照片翻半天、一换机还怕全丢？6个让照片清得干净、备份得安心的小妙招 📸 - 池帅の亦殿</title>
+<meta name="description" content="年底手机相册爆满、找张老照片翻半天、一换机还怕全丢？6个让照片清得干净、备份得安心的小妙招 📸">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📸</text></svg>">
+
+<!-- 中文字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<style>
+/* ===== CSS Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== 主题变量 ===== */
+:root {
+  --pink: #ff8fab;
+  --pink-light: #ffb3c6;
+  --pink-pale: #fff0f5;
+  --pink-deep: #e85d8a;
+  --purple: #c77dff;
+  --purple-light: #e0aaff;
+  --purple-pale: #f8f0ff;
+  --text: #4a4063;
+  --text-light: #7c6f9f;
+  --text-muted: #b0a8c8;
+  --bg: #fdf4ff;
+  --card: #ffffff;
+  --border: #f0d9ff;
+  --radius: 18px;
+  --radius-sm: 10px;
+}
+
+[data-theme="dark"] {
+  --text: #e2d9f3;
+  --text-light: #c4b5e0;
+  --text-muted: #8b7aaf;
+  --bg: #1a1225;
+  --card: #241a34;
+  --border: #3d2d5a;
+  --pink-pale: #2d1a2e;
+  --purple-pale: #201630;
+}
+
+body {
+  font-family: 'Noto Serif SC', 'SimSun', 'STSong', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  transition: background 0.3s, color 0.3s;
+  padding-top: 64px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== 导航栏 ===== */
+.nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--border);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 64px;
+}
+
+[data-theme="dark"] .nav {
+  background: rgba(26, 18, 37, 0.92);
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-decoration: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nav-back {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-back:hover {
+  background: var(--pink-pale);
+}
+
+#dark-toggle {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+  color: var(--text-light);
+}
+
+#dark-toggle:hover {
+  background: var(--pink-pale);
+}
+
+/* ===== 文章容器（核心修复：确保居中）===== */
+.post-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.post-container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.post-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 2rem 0;
+}
+
+.post-cover {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.post-title {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  background: linear-gradient(135deg, var(--pink-deep), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.4;
+}
+
+.post-meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.post-meta span {
+  margin: 0 0.5rem;
+}
+
+.post-tags {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+.tag {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.2rem 0.7rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+/* ===== 文章正文 ===== */
+.post-body {
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+  line-height: 2;
+}
+
+.post-body h1,
+.post-body h2,
+.post-body h3,
+.post-body h4 {
+  color: var(--pink-deep);
+  margin: 1.8rem 0 1rem;
+  line-height: 1.4;
+}
+
+.post-body h1 { font-size: 1.6rem; }
+.post-body h2 { font-size: 1.4rem; }
+.post-body h3 { font-size: 1.2rem; }
+
+.post-body p {
+  margin-bottom: 1.2rem;
+  line-height: 2;
+}
+
+.post-body ul,
+.post-body ol {
+  margin: 0 0 1.2rem 1.5rem;
+  padding-left: 0.5rem;
+}
+
+.post-body li {
+  margin-bottom: 0.6rem;
+  line-height: 1.8;
+}
+
+.post-body code:not(pre code) {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.post-body pre {
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.2rem;
+  overflow-x: auto;
+  padding: 1.2rem;
+  background: #282c34;
+}
+
+.post-body blockquote {
+  border-left: 3px solid var(--pink-light);
+  padding: 0.8rem 1.2rem;
+  color: var(--text-light);
+  font-style: italic;
+  margin-bottom: 1.2rem;
+  background: var(--pink-pale);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.2rem;
+  font-size: 0.92rem;
+}
+
+.post-body th {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+.post-body td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-body img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.post-body a {
+  color: var(--pink-deep);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--pink-light);
+  transition: all 0.2s;
+}
+
+.post-body a:hover {
+  color: var(--purple);
+  border-bottom-color: var(--purple);
+}
+
+/* ===== 分享栏 ===== */
+.share-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 1.2rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  margin-bottom: 2rem;
+}
+
+.share-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.3rem;
+}
+
+.share-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.share-btn:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+
+.share-btn.wx { background: #07c160; color: #fff; }
+.share-btn.qq { background: #12b7f5; color: #fff; }
+.share-btn.wb { background: #e6162d; color: #fff; }
+.share-btn.cp { background: var(--purple-pale); color: var(--purple); }
+
+/* ===== 返回首页 ===== */
+.back-home {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.back-home a {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.back-home a:hover {
+  opacity: 0.85;
+}
+
+/* ===== 粒子背景 ===== */
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.post-wrapper {
+  position: relative;
+  z-index: 1;
+}
+</style>
+
+    <style>
+    /* ===== TOC (文章目录) ===== */
+    .toc-box {
+      background: var(--pink-pale, #fff0f5);
+      border-radius: 10px;
+      border: 1.5px solid var(--border, #f0d9ff);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .toc-title {
+      font-weight: 700;
+      color: var(--pink-deep, #e85d8a);
+      margin-bottom: 0.6rem;
+      font-size: 0.92rem;
+    }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+    }
+    .toc-list li { line-height: 2; }
+    .toc-list a {
+      color: var(--text-light, #7c6f9f);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      display: block;
+      transition: all 0.15s;
+    }
+    .toc-list a:hover {
+      color: var(--pink-deep, #e85d8a);
+      background: rgba(255, 143, 171, 0.1);
+    }
+    .toc-list .toc-h3 {
+      padding-left: 1.2rem;
+      font-size: 0.84rem;
+    }
+    </style>
+
+    <style>
+    /* ===== 回到顶部按钮 ===== */
+    #back-to-top {
+      position:fixed;bottom:2rem;right:2rem;z-index:999;
+      width:48px;height:48px;border-radius:50%;
+      background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;border:none;cursor:pointer;font-size:1.3rem;
+      box-shadow:0 4px 16px rgba(200,100,200,.35);
+      opacity:0;transform:translateY(20px);
+      transition:all .3s ease;
+      pointer-events:none;
+      display:flex;align-items:center;justify-content:center;
+    }
+    #back-to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+    #back-to-top:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 8px 24px rgba(200,100,200,.5)}
+    
+    /* ===== 阅读统计 ===== */
+    .reading-stats {
+      display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;
+      font-size:.85rem;color:var(--text-muted);margin-bottom:1.2rem;
+      padding:0.6rem 0;border-bottom:1px dashed var(--border);
+    }
+    .reading-stats span{display:flex;align-items:center;gap:.3rem}
+    
+    /* ===== 图片懒加载 ===== */
+    .post-body img.lazy-img{opacity:0;transition:opacity .4s ease;min-height:80px;background:linear-gradient(135deg,var(--pink-pale),var(--purple-pale));border-radius:12px}
+    .post-body img.lazy-loaded{opacity:1;background:none;min-height:auto}
+    
+    /* ===== 评论/留言区 ===== */
+    .comment-section {
+      background:var(--card);border-radius:var(--radius);
+      border:1.5px solid var(--border);
+      box-shadow:0 8px 32px rgba(200,100,200,.12);
+      padding:1.8rem;margin-bottom:2rem;
+    }
+    .comment-section h3{color:var(--pink-deep);margin-bottom:1rem;font-size:1.1rem}
+    .comment-form{display:flex;flex-direction:column;gap:.8rem}
+    .comment-form input[type="text"],
+    .comment-form textarea{
+      width:100%;padding:.8rem 1rem;border:1.5px solid var(--border);
+      border-radius:10px;font-size:.9rem;
+      font-family:inherit;color:var(--text);
+      background:var(--bg);transition:border-color .2s;
+    }
+    .comment-form input[type="text"]:focus,
+    .comment-form textarea:focus{
+      outline:none;border-color:var(--pink);
+    }
+    .comment-form textarea{min-height:100px;resize:vertical}
+    .comment-submit{
+      align-self:flex-end;padding:.6rem 1.5rem;border:none;
+      border-radius:20px;background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;
+      transition:opacity .2s;
+    }
+    .comment-submit:hover{opacity:.85}
+    .comment-notice{font-size:.78rem;color:var(--text-muted);text-align:center}
+    .comment-item{
+      padding:1rem 0;border-bottom:1px dashed var(--border);
+    }
+    .comment-item:last-child{border-bottom:none}
+    .c-name{font-weight:700;color:var(--text);font-size:.9rem}
+    .c-time{font-weight:400;color:var(--text-muted);font-size:.78rem;margin-left:.5rem}
+    .c-text{color:var(--text-light);font-size:.88rem;margin-top:.3rem;line-height:1.7}
+    .honeypot{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+    .comment-list{margin-top:1rem}
+    .backup-btn{
+      position:fixed;bottom:7rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .backup-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    .to-start-btn{
+      position:fixed;bottom:12rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .to-start-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    </style>
+
+
+</head>
+<body>
+
+<!-- 粒子背景 -->
+<canvas id="particles"></canvas>
+
+<!-- 导航 -->
+<nav class="nav">
+  <a href="../" class="nav-logo">池帅の亦殿 🌸</a>
+  <div class="nav-actions">
+    <a href="../" class="nav-back">← 返回首页</a>
+    <button id="dark-toggle" onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<!-- 文章 -->
+<div class="post-wrapper">
+  <div class="post-container">
+    <div class="post-header">
+      <div class="post-cover">📸</div>
+      <h1 class="post-title">年底手机相册爆满、找张老照片翻半天、一换机还怕全丢？6个让照片清得干净、备份得安心的小妙招 📸</h1>
+      <div class="post-meta">
+        <span>📅 2026-12-30</span>
+        <span>📂 技术</span>
+      </div>
+      <div class="post-tags" id="post-tags"></div>
+    </div>
+  
+    
+    <!-- TOC 文章目录 -->
+    <div class="toc-box" id="toc-box">
+      <div class="toc-title">📋 文章目录</div>
+                    <ul class="toc-list" id="toc-list"><li><a href="#h-%E4%B8%80%E3%80%81%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%88%A0%EF%BC%9A%E7%94%A8%E3%80%8C%E5%B9%B4%E4%BB%BD%20%2B%20%E4%BA%8B%E4%BB%B6%E3%80%8D%E7%BB%99%E7%9B%B8%E5%86%8C%E6%90%AD%E4%B8%AA%E6%9E%B6%E5%AD%90">一、先别急着删：用「年份 + 事件」给相册搭个架子</a></li>
+<li><a href="#h-%E4%BA%8C%E3%80%81%E6%89%B9%E9%87%8F%E6%8C%91%E5%BA%9F%E7%89%87%EF%BC%9A%E8%BF%9E%E6%8B%8D%E3%80%81%E6%88%AA%E5%9B%BE%E3%80%81%E6%A8%A1%E7%B3%8A%E7%85%A7%E7%89%87%E4%B8%80%E6%AC%A1%E7%AD%9B%E6%8E%89">二、批量挑废片：连拍、截图、模糊照片一次筛掉</a></li>
+<li><a href="#h-%E4%B8%89%E3%80%81%E9%87%8D%E5%A4%8D%E7%85%A7%E7%89%87%E6%80%8E%E4%B9%88%E6%B8%85%EF%BC%9A%E6%88%90%E7%BB%84%E6%AF%94%E5%AF%B9%EF%BC%8C%E5%88%AB%E9%9D%A0%E8%82%89%E7%9C%BC%E4%B8%80%E5%BC%A0%E5%BC%A0%E6%89%BE">三、重复照片怎么清：成组比对，别靠肉眼一张张找</a></li>
+<li><a href="#h-%E5%9B%9B%E3%80%81%E9%87%8D%E8%A6%81%E7%85%A7%E7%89%87%E5%88%AB%E5%8F%AA%E5%AD%98%E6%89%8B%E6%9C%BA%EF%BC%9A%E7%BB%99%E5%9B%9E%E5%BF%86%E4%B8%8A%E3%80%8C3-2-1%E3%80%8D%E4%BF%9D%E9%99%A9">四、重要照片别只存手机：给回忆上「3-2-1」保险</a></li>
+<li><a href="#h-%E4%BA%94%E3%80%81%E6%8D%A2%E6%9C%BA%E6%88%96%E6%B8%85%E7%A9%BA%E9%97%B4%E5%89%8D%EF%BC%8C%E5%81%9A%E4%B8%80%E6%AC%A1%E3%80%8C%E5%8F%AF%E6%81%A2%E5%A4%8D%E3%80%8D%E9%AA%8C%E8%AF%81">五、换机或清空间前，做一次「可恢复」验证</a></li>
+<li><a href="#h-%E5%85%AD%E3%80%81%E5%8F%91%E5%9B%BE%E5%89%8D%E5%85%88%E6%89%93%E7%A0%81%EF%BC%9A%E9%9A%90%E7%A7%81%E6%B8%85%E7%90%86%E4%B9%9F%E6%98%AF%E5%B9%B4%E6%9C%AB%E5%8A%9F%E8%AF%BE">六、发图前先打码：隐私清理也是年末功课</a></li>
+<li><a href="#h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E%EF%BC%9A%E4%B8%80%E5%B9%B4%E4%B8%80%E6%AC%A1%EF%BC%8C%E7%BB%99%E5%9B%9E%E5%BF%86%E7%95%99%E4%B8%AA%E7%A8%B3%E5%A6%A5%E7%9A%84%E5%AE%B6">写在最后：一年一次，给回忆留个稳妥的家</a></li>
+</ul>
+
+
+
+    
+
+
+    
+
+    
+    </div>    <!-- 阅读统计 -->
+    <div class="reading-stats" id="reading-stats">
+      <span>📝 字数：<strong id="word-count">2,357</strong></span>
+      <span>⏱ 阅读：<strong id="read-time">约 9 分钟</strong></span>
+    </div>
+<div class="post-body" id="post-body">
+<p>&lt;p&gt;一年到头，手机相册大概是最「默默变胖」的地方：春节的红包截图、春天的花、夏天的旅行连拍、秋天的落叶、冬天的聚餐，再加上随手拍的快递单、停车小票、菜单、聊天记录截图，几千张照片挤在一起，提示「存储空间不足」的时候才慌了神。想清理吧，又怕手一滑删掉孩子第一次走路的那一段；想备份吧，云盘同步开关开了半天，却从没验证过到底传上去没有。真到换手机、手机进水、误删相册的那一天，才发现最舍不得的东西其实最没保障。&lt;/p&gt;<br>&lt;p&gt;年末正好有几天空闲，不妨花半小时，按下面 6 个步骤给相册做一次「大扫除 + 上保险」。不用记复杂软件，也不用一字一句翻几千张照片，照着做就能把相册清得干净、备份得踏实。&lt;/p&gt;</p>
+<p><img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=1000&q=80" alt="复古相机与纸质照片" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E4%B8%80%E3%80%81%E5%85%88%E5%88%AB%E6%80%A5%E7%9D%80%E5%88%A0%EF%BC%9A%E7%94%A8%E3%80%8C%E5%B9%B4%E4%BB%BD%20%2B%20%E4%BA%8B%E4%BB%B6%E3%80%8D%E7%BB%99%E7%9B%B8%E5%86%8C%E6%90%AD%E4%B8%AA%E6%9E%B6%E5%AD%90">一、先别急着删：用「年份 + 事件」给相册搭个架子</h2>
+<p>很多人一上来就按时间倒序猛删，结果删到一半忘了自己清理到哪儿，还把同一场聚会的照片拆得七零八落。更稳的做法是先搭架子、再动刀。</p>
+<p>打开系统相册，按年份建几个相簿，比如「2026 · 家人」「2026 · 旅行」「2026 · 证件与票据」「2026 · 待整理」。命名里带上年份，明年翻起来一眼就能分清，也方便以后整年打包导出。</p>
+<p>整理时按「事件」而不是按「单张」拖：一趟两天的短途旅行、一顿生日饭、一次体检报告，各自归到一个相簿里。手机自带的相簿支持多选和批量移动，一次拖二三十张也就几秒钟。至于「待整理」这个筐，专门收那些一时拿不准的照片，先放心地丢进去，别在清理当天就做生死决定——隔一周再看，九成你会发现自己根本想不起它为什么拍的，删起来毫不犹豫。</p>
+<h2 id="h-%E4%BA%8C%E3%80%81%E6%89%B9%E9%87%8F%E6%8C%91%E5%BA%9F%E7%89%87%EF%BC%9A%E8%BF%9E%E6%8B%8D%E3%80%81%E6%88%AA%E5%9B%BE%E3%80%81%E6%A8%A1%E7%B3%8A%E7%85%A7%E7%89%87%E4%B8%80%E6%AC%A1%E7%AD%9B%E6%8E%89">二、批量挑废片：连拍、截图、模糊照片一次筛掉</h2>
+<p>相册里真正占地方的，往往不是舍不得删的好照片，而是根本不会再看一眼的「过程片」。三类最先清，效率最高：</p>
+<li><strong>连拍和连录</strong>：手机连拍一次能出十几张几乎一样的画面，只留构图最稳、表情最自然的一张，其余全选删除；长按连拍 Bundle 可以整组展开对比，比逐张翻快得多。</li>
+<li><strong>截图类</strong>：快递单、优惠券、天气、聊天记录、付款成功页，按地点搜「最近删除」不行，但可以直接在搜索框输入「截图」或「屏幕截图」，系统一般会把截图单独归类，一键全选后只留票据、保修卡、行程单这类还有用的。</li>
+<li><strong>糊片和黑片</strong>：手抖拍虚、镜头被手指挡住、口袋里误触拍到的黑屏，在相册里快速滑动时顺手勾掉，别攒着。</li>
+<p>有个小技巧：清理时把手机调成飞行模式、插上电，避免微信推送和弹窗不断打断；每次只清一个年份或一个月，二十分钟一组，比一口气清三年更容易坚持。</p>
+<h2 id="h-%E4%B8%89%E3%80%81%E9%87%8D%E5%A4%8D%E7%85%A7%E7%89%87%E6%80%8E%E4%B9%88%E6%B8%85%EF%BC%9A%E6%88%90%E7%BB%84%E6%AF%94%E5%AF%B9%EF%BC%8C%E5%88%AB%E9%9D%A0%E8%82%89%E7%9C%BC%E4%B8%80%E5%BC%A0%E5%BC%A0%E6%89%BE">三、重复照片怎么清：成组比对，别靠肉眼一张张找</h2>
+<p>同一张照片往往会在相册、微信自动保存、相册同步、旧手机导入里出现三四份，占了好几倍空间。人工找重几乎不可能，好在现在的手机都自带工具：</p>
+<li>iPhone 在「照片 › 实用工具」里有「重复项目」入口，会自动把内容相同的照片归成一组，点「合并」即可保留画质最好的一份，同时把相册、收藏等关联信息合过去；</li>
+<li>安卓阵营大多在「相册 › 清理 / 工具箱」里提供「重复照片」或「相似照片」扫描，华为、小米、OPPO、vivo 的位置略有不同，认准「重复」而不是「智能清理」就行；</li>
+<li>微信收到的图片如果重复太多，可以在微信「我 › 设置 › 通用 › 照片、视频、文件和通话」里关掉「自动下载」与「自动保存」，从源头减少二次堆积。</li>
+<p>需要提醒的是：自动识别擅长「一模一样」的重复，对「同一场景不同构图」的相似照片仍要自己看一眼再删，尤其是孩子的成长照、老人合影这类不可重拍的画面，宁可多留两张，也别交给算法一刀切。</p>
+<p><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=1000&q=80" alt="摄影师的相机" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%9B%9B%E3%80%81%E9%87%8D%E8%A6%81%E7%85%A7%E7%89%87%E5%88%AB%E5%8F%AA%E5%AD%98%E6%89%8B%E6%9C%BA%EF%BC%9A%E7%BB%99%E5%9B%9E%E5%BF%86%E4%B8%8A%E3%80%8C3-2-1%E3%80%8D%E4%BF%9D%E9%99%A9">四、重要照片别只存手机：给回忆上「3-2-1」保险</h2>
+<p>清完重复，下一步是备份。最让人安心的不是「我开了云同步」，而是遵守一个笨办法——<strong>3-2-1 原则</strong>：重要照片留 <strong>3 份</strong>，用 <strong>2 种</strong>不同介质，其中 <strong>1 份</strong>放在远离家的位置。</p>
+<p>落到普通家庭，可以这么配：</p>
+<li><strong>第 1 份</strong>：手机本机，随时能翻；</li>
+<li><strong>第 2 份</strong>：云相册（iCloud、Google 相册、各家手机厂商云服务任选其一），开启「Wi-Fi 下自动备份」，并确认设置里没有勾选「优化存储空间」把原图悄悄替换成缩略图——如果想长期保存原图，务必留「下载并保留原片」；</li>
+<li><strong>第 3 份</strong>：一年一次导出到移动硬盘或电脑硬盘，断网存放。iPhone 可以用数据线连电脑「导入照片」或「导出原片」，安卓多数插线后直接复制 DCIM 文件夹；如果照片多，按年份建文件夹，比一次性拷一个几万张的大目录好找得多。</li>
+<p>云盘订阅到期、账号换绑、服务变更都可能带来风险，硬盘也有寿命，所以「两份不同介质 + 一份异地」才是互补，而不是互相替代。备份完成后记得看一眼占用空间：如果手机显示「已优化」而云端实际没传完，这份备份就等于没有。</p>
+<h2 id="h-%E4%BA%94%E3%80%81%E6%8D%A2%E6%9C%BA%E6%88%96%E6%B8%85%E7%A9%BA%E9%97%B4%E5%89%8D%EF%BC%8C%E5%81%9A%E4%B8%80%E6%AC%A1%E3%80%8C%E5%8F%AF%E6%81%A2%E5%A4%8D%E3%80%8D%E9%AA%8C%E8%AF%81">五、换机或清空间前，做一次「可恢复」验证</h2>
+<p>备份最容易翻车的一步，是<strong>只做了上传动作，没做恢复验证</strong>。年末正好抽十分钟，用最笨的方法验一次：</p>
+<p>随机挑 3 张不同年份的照片——最好包含一张原图、一段视频、一张带 Live 或 HDR 效果的照片——在另一台设备或网页版云相册里打开、放大、下载下来，确认画面清晰、时间信息还在、视频能完整播放。再试着从云端把一张照片恢复到手机，走通整个流程，心里才有底。</p>
+<p>如果准备换手机，顺序一定是：<strong>先备份 → 再验证 → 最后才在新机上恢复 → 确认无误后再清空旧机</strong>。旧手机别急着抹掉或卖掉，至少保留一到两周；很多人都是在旧机转手后，才想起某张老照片只存在微信缓存里没导出。</p>
+<p>顺手再检查两个开关：相册「最近删除」默认保留 30 天，清完重要照片后别立刻清空；云服务的「释放本机空间」会删掉本地原图，若流量或 Wi-Fi 不稳定，建议等备份进度条彻底走完再开。</p>
+<h2 id="h-%E5%85%AD%E3%80%81%E5%8F%91%E5%9B%BE%E5%89%8D%E5%85%88%E6%89%93%E7%A0%81%EF%BC%9A%E9%9A%90%E7%A7%81%E6%B8%85%E7%90%86%E4%B9%9F%E6%98%AF%E5%B9%B4%E6%9C%AB%E5%8A%9F%E8%AF%BE">六、发图前先打码：隐私清理也是年末功课</h2>
+<p>相册里除了回忆，还藏着不少敏感信息：身份证、户口本、车票、快递面单、体检单、孩子学校的通知、银行卡和门禁卡照片。这些随手拍存在手机里没问题，但一旦连上云同步、shared 相簿或发给别人，就可能连原始定位一起带出去。</p>
+<p>年末可以顺手做三件小事：</p>
+<li><strong>给证件类单独建相簿</strong>，用完及时删掉截图，别让快递面单在相册里躺一整年；</li>
+<li><strong>关掉拍照定位</strong>：在「设置 › 隐私 › 定位服务 › 相机」里改成「永不」或在分享时去掉位置，照片不会自动带 GPS 信息；分享给外人前，用系统自带的标记工具把姓名、手机号、地址、二维码涂黑，注意是「涂实心」而不是画个框，别只靠裁剪——原图元数据里可能还留着信息；</li>
+<li><strong>检查共享相簿和家庭成员授权</strong>：给家人开过的共享相册，年末看一眼有没有把不该共享的私密照片误拖进去，该关就关。</li>
+<p>这项花不了五分钟，却省掉很多后续麻烦。</p>
+<p><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=1000&q=80" alt="拍立得相机" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E%EF%BC%9A%E4%B8%80%E5%B9%B4%E4%B8%80%E6%AC%A1%EF%BC%8C%E7%BB%99%E5%9B%9E%E5%BF%86%E7%95%99%E4%B8%AA%E7%A8%B3%E5%A6%A5%E7%9A%84%E5%AE%B6">写在最后：一年一次，给回忆留个稳妥的家</h2>
+<p>相册整理的难点从来不是技术，而是「舍不得」和「怕出错」。把流程拆开就会轻松很多：先搭相簿架子，再批量清废片和重复，接着按 3-2-1 做两份备份，最后抽样验证一次能不能恢复。半小时左右，手机腾出几个 G，心里也多一份踏实。</p>
+<p>不妨把「年末相册整理」放进明年的日历提醒里，和换季收纳、检查保单放同一天。照片会越来越多，设备会越换越新，但只要每年认真归档一次，那些真正重要的瞬间就不会被埋在几千张截图里，也不会因为一次误删或换机而突然消失。新的一年，轻装上阵，回忆也妥妥当当地留好。</p>
+<div class="share-bar">
+      <span class="share-label">分享到：</span>
+      <button class="share-btn wx" onclick="shareWX()" title="微信分享">💬</button>
+      <button class="share-btn qq" onclick="shareQQ()" title="QQ分享">🐧</button>
+      <button class="share-btn wb" onclick="shareWB()" title="微博分享">📢</button>
+      <button class="share-btn cp" onclick="copyLink()" title="复制链接">🔗</button>
+    </div>
+  
+    <!-- 留言区 -->
+    <div class="comment-section" id="comment-section">
+      <h3>💬 留言区</h3>
+      <div class="comment-form" id="comment-form">
+        <div class="honeypot" aria-hidden="true">
+          <label>网站</label><input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="text" id="c-name" placeholder="你的昵称（必填）" maxlength="30" required>
+        <textarea id="c-text" placeholder="写点什么吧..." maxlength="1000" required></textarea>
+        <button class="comment-submit" onclick="submitComment()">✨ 发布留言</button>
+        <div class="comment-notice">📌 留言会保存在本地浏览器中，仅你可见</div>
+      </div>
+      <div class="comment-list" id="comment-list"></div>
+    </div>
+
+    <div class="back-home" id="back-home">
+      <a href="../">← 返回首页 池帅の亦殿</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ======================== 粒子背景 ========================
+(function(){
+  var canvas = document.getElementById('particles');
+  var ctx = canvas.getContext('2d');
+  var particles = [];
+  var W, H;
+  
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  
+  var SYMBOLS = ['🌸','✨','💖','🌙','⭐','🎀','🍃','💫'];
+  
+  function createParticle(){
+    return {
+      x: Math.random() * W,
+      y: H + 20,
+      symbol: SYMBOLS[Math.floor(Math.random() * SYMBOLS.length)],
+      size: 12 + Math.random() * 18,
+      speed: 0.3 + Math.random() * 0.8,
+      drift: (Math.random() - 0.5) * 0.5,
+      opacity: 0.3 + Math.random() * 0.5,
+      rotation: Math.random() * 360,
+      rotSpeed: (Math.random() - 0.5) * 2
+    };
+  }
+  
+  for(var i = 0; i < 25; i++) particles.push(createParticle());
+  
+  function animate(){
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(function(p){
+      ctx.save();
+      ctx.globalAlpha = p.opacity;
+      ctx.font = p.size + 'px serif';
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation * Math.PI / 180);
+      ctx.fillText(p.symbol, 0, 0);
+      ctx.restore();
+      p.y -= p.speed;
+      p.x += p.drift;
+      p.rotation += p.rotSpeed;
+      if(p.y < -30) Object.assign(p, createParticle());
+    });
+    if(Math.random() < 0.02 && particles.length < 30) particles.push(createParticle());
+    if(particles.length > 30) particles.shift();
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+// ======================== 暗黑模式 ========================
+function toggleDark(){
+  var html = document.documentElement;
+  var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('blog_theme', next);
+}
+(function(){
+  var saved = localStorage.getItem('blog_theme');
+  if(saved) document.documentElement.setAttribute('data-theme', saved);
+})();
+
+// ======================== 分享功能 ========================
+function shareWX(){
+  var qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+  var modal = document.getElementById('wx-share-modal');
+  if(!modal){
+    modal = document.createElement('div');
+    modal.id = 'wx-share-modal';
+    modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:9999;';
+    modal.innerHTML = '<div style="background:#fff;border-radius:16px;padding:2rem;text-align:center;max-width:280px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,.3);">'
+      + '<div style="font-size:2rem;margin-bottom:.5rem">💬</div>'
+      + '<h3 style="color:#07c160;margin-bottom:1rem;font-size:1.1rem">微信扫码分享</h3>'
+      + '<img id="wx-share-qr" style="width:180px;height:180px;border-radius:8px;border:2px solid #eee;" />'
+      + '<p style="margin-top:1rem;color:#888;font-size:.85rem;line-height:1.6">打开微信扫一扫<br>即可分享给好友或朋友圈</p>'
+      + '<button onclick="document.getElementById(\'wx-share-modal\').style.display=\'none\'" style="margin-top:1rem;padding:.5rem 1.5rem;background:#07c160;color:#fff;border:none;border-radius:20px;cursor:pointer;font-size:.9rem">关闭</button>'
+      + '</div>';
+    modal.onclick = function(e){ if(e.target===modal) modal.style.display='none'; };
+    document.body.appendChild(modal);
+  }
+  document.getElementById('wx-share-qr').src = qrUrl;
+  modal.style.display = 'flex';
+}
+function shareQQ(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + url + '&title=' + title + '&summary=&site=%E6%B1%A0%E5%B8%85%E3%81%AE%E4%BA%A6%E6%AE%BF', '_blank', 'width=700,height=600');
+}
+function shareWB(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://service.weibo.com/share/share.php?url=' + url + '&title=' + title + '&language=zh_cn', '_blank', 'width=700,height=550');
+}
+function copyLink(){
+  var url = location.origin + location.pathname;
+  var btn = (event && event.currentTarget) || null;
+  function showToast(){
+    if(btn){ var orig=btn.innerHTML; btn.innerHTML='✅'; btn.style.background='#4caf50'; setTimeout(function(){ btn.innerHTML=orig; btn.style.background=''; },2000); }
+    var t=document.createElement('div');
+    t.textContent='🔗 链接已复制！';
+    t.style.cssText='position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.78);color:#fff;padding:.6rem 1.5rem;border-radius:20px;font-size:.9rem;z-index:9999;pointer-events:none;';
+    document.body.appendChild(t);
+    setTimeout(function(){ t.remove(); },2500);
+  }
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(url).then(showToast).catch(function(){
+      try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+    });
+  } else {
+    try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+  }
+}
+
+// ======================== 代码高亮 ========================
+window.addEventListener('DOMContentLoaded', function(){
+  if(typeof hljs !== 'undefined'){
+    document.querySelectorAll('pre code').forEach(function(b){
+      try{ hljs.highlightElement(b); }catch(e){}
+    });
+  }
+  buildTOC_legacy();
+});
+</script>
+
+<script>
+document.getElementById("post-tags").innerHTML = ["相册整理", "手机备份", "重复照片", "隐私打码", "年末整理", "生活小技巧"].map(function(t) {
+  return '<span class="tag">' + t + '</span>';
+}).join("");
+</script>
+
+<script>
+// ======================== 文章目录 TOC ========================
+    function buildTOC_legacy() { // 动态重建 TOC - 已修复
+      var body = document.getElementById('post-body');
+      if (!body) return;
+      var headings = body.querySelectorAll('h2, h3');
+      var tocBox = document.getElementById('toc-box');
+      var tocList = document.getElementById('toc-list');
+      if (headings.length < 2) {
+        if (tocBox) tocBox.style.display = 'none';
+        return;
+      }
+      if (tocBox) tocBox.style.display = 'block';
+      tocList.innerHTML = '';
+      for (var i = 0; i < headings.length; i++) {
+        var h = headings[i];
+        var level = h.tagName === 'H3' ? 'toc-h3' : '';
+        var li = document.createElement('li');
+        if (level) li.className = level;
+        var a = document.createElement('a');
+        // 自动生成 ID：如果标题没有 id，从文本内容生成
+        var headingId = h.id;
+        if (!headingId) {
+          headingId = h.textContent.replace(/[^\w\u4e00-\u9fff]/g, '').substring(0, 50);
+          h.id = headingId;
+        }
+        a.href = '#' + headingId;
+        a.textContent = h.textContent;
+        a.onclick = function(e) {
+          e.preventDefault();
+          var targetId = this.getAttribute('href').slice(1);
+          var el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({behavior: 'smooth'});
+          return false;
+        };
+        li.appendChild(a);
+        tocList.appendChild(li);
+      }
+    }
+    
+    // TOC已改为静态HTML
+</script>
+
+<script>
+// ======================== 回到顶部 ========================
+(function backToTop(){
+  var btn = document.getElementById('back-to-top');
+  if(!btn) return;
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      requestAnimationFrame(function(){
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        if(y > 400){ btn.classList.add('show'); }
+        else { btn.classList.remove('show'); }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+})();
+function scrollToTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+
+// ======================== 图片懒加载 ========================
+(function lazyLoadImgs(){
+  if(!('IntersectionObserver' in window)) return;
+  var imgs = document.querySelectorAll('.post-body img:not(.lazy-img):not(.lazy-loaded)');
+  imgs.forEach(function(img){
+    if(img.src && !img.loading){
+      img.classList.add('lazy-img');
+      img.setAttribute('loading','lazy');
+    }
+  });
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var img = entry.target;
+        if(img.dataset.src){
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+        }
+        img.classList.add('lazy-loaded');
+        img.classList.remove('lazy-img');
+        observer.unobserve(img);
+      }
+    });
+  },{rootMargin:'200px'});
+  document.querySelectorAll('.post-body img[data-src]').forEach(function(img){
+    observer.observe(img);
+  });
+  document.querySelectorAll('.post-body img').forEach(function(img){
+    img.setAttribute('loading','lazy');
+    if(!img.complete){ img.classList.add('lazy-img'); }
+    img.addEventListener('load',function(){ img.classList.add('lazy-loaded'); });
+    if(img.complete){ img.classList.add('lazy-loaded'); }
+  });
+})();
+
+// ======================== 评论/留言系统 ========================
+(function loadComments(){
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var list = document.getElementById('comment-list');
+  if(!list) return;
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var html = '';
+  comments.forEach(function(c){
+    html += '<div class="comment-item"><div class="c-name">' +
+      escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+      '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+  });
+  list.innerHTML = html;
+})();
+
+function submitComment(){
+  var nameEl = document.getElementById('c-name');
+  var textEl = document.getElementById('c-text');
+  var hpEl = document.getElementById('hp-website');
+  if(!nameEl || !textEl) return;
+  if(hpEl && hpEl.value.trim() !== ''){ alert('留言失败，请重试'); return; }
+  var name = nameEl.value.trim();
+  var text = textEl.value.trim();
+  if(!name){ alert('请输入昵称'); nameEl.focus(); return; }
+  if(!text){ alert('请输入留言内容'); textEl.focus(); return; }
+  if(text.length > 1000){ alert('留言内容过长，请控制在1000字以内'); return; }
+  var spamWords = /广告|推广|加微信|加QQ|赚钱|兼职|代购|http|www\./i;
+  if(spamWords.test(text)){ alert('留言内容包含敏感词，请修改后重试'); return; }
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var now = new Date();
+  var timeStr = now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate())+' '+
+                pad(now.getHours())+':'+pad(now.getMinutes());
+  comments.push({name:name, text:text, time:timeStr});
+  localStorage.setItem(key, JSON.stringify(comments));
+  nameEl.value = '';
+  textEl.value = '';
+  var list = document.getElementById('comment-list');
+  if(list){
+    var html2 = '';
+    comments.forEach(function(c){
+      html2 += '<div class="comment-item"><div class="c-name">' +
+        escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+        '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+    });
+    list.innerHTML = html2;
+  }
+  alert('留言已保存');
+}
+
+function pad(n){ return n < 10 ? '0' + n : '' + n; }
+function escapeHtml(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+// ======================== 全站备份导出 ========================
+function exportBackup(){
+  try{
+    var data = {
+      title: document.title,
+      url: window.location.href,
+      content: document.getElementById('post-body') ? document.getElementById('post-body').innerHTML : '',
+      timestamp: new Date().toISOString(),
+      comments: JSON.parse(localStorage.getItem('blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'))) || '[]')
+    };
+    var blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'backup_' + new Date().toISOString().slice(0,10) + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    alert('当前文章备份已导出');
+  } catch(e){ alert('导出失败: ' + e.message); }
+}
+</script>
+
+
+    <!-- 回到顶部 -->
+    <button id="back-to-top" title="回到顶部" onclick="scrollToTop()">⬆</button>
+
+    <!-- 返回文首 -->
+    <button class="to-start-btn" onclick="scrollToTop()" title="返回文章开始">🔝 返回文首</button>
+
+    <!-- 备份按钮 -->
+    <button class="backup-btn" onclick="exportBackup()" title="一键导出全站内容">💾 导出备份</button>
+
+
+</body>
+</html>

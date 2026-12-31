@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- 防缓存：确保访客始终看到最新文章 -->
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>圣诞送礼总发愁：包装纸剪不齐、蝴蝶结系不紧、鲜花两天就蔫？6个让礼物体面又省心的小妙招 🎄 - 池帅の亦殿</title>
+<meta name="description" content="圣诞送礼总发愁：包装纸剪不齐、蝴蝶结系不紧、鲜花两天就蔫？6个让礼物体面又省心的小妙招 🎄">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+
+<!-- 中文字体 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<style>
+/* ===== CSS Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== 主题变量 ===== */
+:root {
+  --pink: #ff8fab;
+  --pink-light: #ffb3c6;
+  --pink-pale: #fff0f5;
+  --pink-deep: #e85d8a;
+  --purple: #c77dff;
+  --purple-light: #e0aaff;
+  --purple-pale: #f8f0ff;
+  --text: #4a4063;
+  --text-light: #7c6f9f;
+  --text-muted: #b0a8c8;
+  --bg: #fdf4ff;
+  --card: #ffffff;
+  --border: #f0d9ff;
+  --radius: 18px;
+  --radius-sm: 10px;
+}
+
+[data-theme="dark"] {
+  --text: #e2d9f3;
+  --text-light: #c4b5e0;
+  --text-muted: #8b7aaf;
+  --bg: #1a1225;
+  --card: #241a34;
+  --border: #3d2d5a;
+  --pink-pale: #2d1a2e;
+  --purple-pale: #201630;
+}
+
+body {
+  font-family: 'Noto Serif SC', 'SimSun', 'STSong', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  transition: background 0.3s, color 0.3s;
+  padding-top: 64px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== 导航栏 ===== */
+.nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--border);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 64px;
+}
+
+[data-theme="dark"] .nav {
+  background: rgba(26, 18, 37, 0.92);
+}
+
+.nav-logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-decoration: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nav-back {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-back:hover {
+  background: var(--pink-pale);
+}
+
+#dark-toggle {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+  color: var(--text-light);
+}
+
+#dark-toggle:hover {
+  background: var(--pink-pale);
+}
+
+/* ===== 文章容器（核心修复：确保居中）===== */
+.post-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.post-container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.post-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 2rem 0;
+}
+
+.post-cover {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.post-title {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  background: linear-gradient(135deg, var(--pink-deep), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.4;
+}
+
+.post-meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.post-meta span {
+  margin: 0 0.5rem;
+}
+
+.post-tags {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+.tag {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.2rem 0.7rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+/* ===== 文章正文 ===== */
+.post-body {
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+  line-height: 2;
+}
+
+.post-body h1,
+.post-body h2,
+.post-body h3,
+.post-body h4 {
+  color: var(--pink-deep);
+  margin: 1.8rem 0 1rem;
+  line-height: 1.4;
+}
+
+.post-body h1 { font-size: 1.6rem; }
+.post-body h2 { font-size: 1.4rem; }
+.post-body h3 { font-size: 1.2rem; }
+
+.post-body p {
+  margin-bottom: 1.2rem;
+  line-height: 2;
+}
+
+.post-body ul,
+.post-body ol {
+  margin: 0 0 1.2rem 1.5rem;
+  padding-left: 0.5rem;
+}
+
+.post-body li {
+  margin-bottom: 0.6rem;
+  line-height: 1.8;
+}
+
+.post-body code:not(pre code) {
+  background: var(--pink-pale);
+  color: var(--pink-deep);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.post-body pre {
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.2rem;
+  overflow-x: auto;
+  padding: 1.2rem;
+  background: #282c34;
+}
+
+.post-body blockquote {
+  border-left: 3px solid var(--pink-light);
+  padding: 0.8rem 1.2rem;
+  color: var(--text-light);
+  font-style: italic;
+  margin-bottom: 1.2rem;
+  background: var(--pink-pale);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.2rem;
+  font-size: 0.92rem;
+}
+
+.post-body th {
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+.post-body td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-body img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.post-body a {
+  color: var(--pink-deep);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--pink-light);
+  transition: all 0.2s;
+}
+
+.post-body a:hover {
+  color: var(--purple);
+  border-bottom-color: var(--purple);
+}
+
+/* ===== 分享栏 ===== */
+.share-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 1.2rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 32px rgba(200, 100, 200, 0.12);
+  margin-bottom: 2rem;
+}
+
+.share-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.3rem;
+}
+
+.share-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.share-btn:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+
+.share-btn.wx { background: #07c160; color: #fff; }
+.share-btn.qq { background: #12b7f5; color: #fff; }
+.share-btn.wb { background: #e6162d; color: #fff; }
+.share-btn.cp { background: var(--purple-pale); color: var(--purple); }
+
+/* ===== 返回首页 ===== */
+.back-home {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.back-home a {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--pink), var(--purple));
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.back-home a:hover {
+  opacity: 0.85;
+}
+
+/* ===== 粒子背景 ===== */
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.post-wrapper {
+  position: relative;
+  z-index: 1;
+}
+</style>
+
+    <style>
+    /* ===== TOC (文章目录) ===== */
+    .toc-box {
+      background: var(--pink-pale, #fff0f5);
+      border-radius: 10px;
+      border: 1.5px solid var(--border, #f0d9ff);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .toc-title {
+      font-weight: 700;
+      color: var(--pink-deep, #e85d8a);
+      margin-bottom: 0.6rem;
+      font-size: 0.92rem;
+    }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+    }
+    .toc-list li { line-height: 2; }
+    .toc-list a {
+      color: var(--text-light, #7c6f9f);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      display: block;
+      transition: all 0.15s;
+    }
+    .toc-list a:hover {
+      color: var(--pink-deep, #e85d8a);
+      background: rgba(255, 143, 171, 0.1);
+    }
+    .toc-list .toc-h3 {
+      padding-left: 1.2rem;
+      font-size: 0.84rem;
+    }
+    </style>
+
+    <style>
+    /* ===== 回到顶部按钮 ===== */
+    #back-to-top {
+      position:fixed;bottom:2rem;right:2rem;z-index:999;
+      width:48px;height:48px;border-radius:50%;
+      background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;border:none;cursor:pointer;font-size:1.3rem;
+      box-shadow:0 4px 16px rgba(200,100,200,.35);
+      opacity:0;transform:translateY(20px);
+      transition:all .3s ease;
+      pointer-events:none;
+      display:flex;align-items:center;justify-content:center;
+    }
+    #back-to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+    #back-to-top:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 8px 24px rgba(200,100,200,.5)}
+    
+    /* ===== 阅读统计 ===== */
+    .reading-stats {
+      display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;
+      font-size:.85rem;color:var(--text-muted);margin-bottom:1.2rem;
+      padding:0.6rem 0;border-bottom:1px dashed var(--border);
+    }
+    .reading-stats span{display:flex;align-items:center;gap:.3rem}
+    
+    /* ===== 图片懒加载 ===== */
+    .post-body img.lazy-img{opacity:0;transition:opacity .4s ease;min-height:80px;background:linear-gradient(135deg,var(--pink-pale),var(--purple-pale));border-radius:12px}
+    .post-body img.lazy-loaded{opacity:1;background:none;min-height:auto}
+    
+    /* ===== 评论/留言区 ===== */
+    .comment-section {
+      background:var(--card);border-radius:var(--radius);
+      border:1.5px solid var(--border);
+      box-shadow:0 8px 32px rgba(200,100,200,.12);
+      padding:1.8rem;margin-bottom:2rem;
+    }
+    .comment-section h3{color:var(--pink-deep);margin-bottom:1rem;font-size:1.1rem}
+    .comment-form{display:flex;flex-direction:column;gap:.8rem}
+    .comment-form input[type="text"],
+    .comment-form textarea{
+      width:100%;padding:.8rem 1rem;border:1.5px solid var(--border);
+      border-radius:10px;font-size:.9rem;
+      font-family:inherit;color:var(--text);
+      background:var(--bg);transition:border-color .2s;
+    }
+    .comment-form input[type="text"]:focus,
+    .comment-form textarea:focus{
+      outline:none;border-color:var(--pink);
+    }
+    .comment-form textarea{min-height:100px;resize:vertical}
+    .comment-submit{
+      align-self:flex-end;padding:.6rem 1.5rem;border:none;
+      border-radius:20px;background:linear-gradient(135deg,var(--pink),var(--purple));
+      color:#fff;font-weight:700;cursor:pointer;font-size:.9rem;
+      transition:opacity .2s;
+    }
+    .comment-submit:hover{opacity:.85}
+    .comment-notice{font-size:.78rem;color:var(--text-muted);text-align:center}
+    .comment-item{
+      padding:1rem 0;border-bottom:1px dashed var(--border);
+    }
+    .comment-item:last-child{border-bottom:none}
+    .c-name{font-weight:700;color:var(--text);font-size:.9rem}
+    .c-time{font-weight:400;color:var(--text-muted);font-size:.78rem;margin-left:.5rem}
+    .c-text{color:var(--text-light);font-size:.88rem;margin-top:.3rem;line-height:1.7}
+    .honeypot{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+    .comment-list{margin-top:1rem}
+    .backup-btn{
+      position:fixed;bottom:7rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .backup-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    .to-start-btn{
+      position:fixed;bottom:12rem;right:2rem;z-index:999;
+      padding:.5rem 1rem;border-radius:20px;border:1.5px solid var(--border);
+      background:var(--card);color:var(--text-light);cursor:pointer;
+      font-size:.82rem;transition:all .2s;opacity:.75;
+    }
+    .to-start-btn:hover{opacity:1;background:var(--pink-pale);color:var(--pink-deep);border-color:var(--pink-light)}
+    </style>
+
+
+</head>
+<body>
+
+<!-- 粒子背景 -->
+<canvas id="particles"></canvas>
+
+<!-- 导航 -->
+<nav class="nav">
+  <a href="../" class="nav-logo">池帅の亦殿 🌸</a>
+  <div class="nav-actions">
+    <a href="../" class="nav-back">← 返回首页</a>
+    <button id="dark-toggle" onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<!-- 文章 -->
+<div class="post-wrapper">
+  <div class="post-container">
+    <div class="post-header">
+      <div class="post-cover">🎄</div>
+      <h1 class="post-title">圣诞送礼总发愁：包装纸剪不齐、蝴蝶结系不紧、鲜花两天就蔫？6个让礼物体面又省心的小妙招 🎄</h1>
+      <div class="post-meta">
+        <span>📅 2026-12-25</span>
+        <span>📂 生活常识</span>
+      </div>
+      <div class="post-tags" id="post-tags"></div>
+    </div>
+  
+    
+    <!-- TOC 文章目录 -->
+    <div class="toc-box" id="toc-box">
+      <div class="toc-title">📋 文章目录</div>
+                    <ul class="toc-list" id="toc-list"><li><a href="#h-%E4%B8%80%E3%80%81%E5%85%88%E6%8A%8A%E7%BA%B8%E8%A3%81%E5%AF%B9%EF%BC%9A%E8%AE%B0%E4%BD%8F%E4%B8%80%E4%B8%AA%E5%85%AC%E5%BC%8F%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%8D%E5%A4%8D%E5%89%AA">一、先把纸裁对：记住一个公式，不用反复剪</a></li>
+<li><a href="#h-%E4%BA%8C%E3%80%81%E8%9D%B4%E8%9D%B6%E7%BB%93%E6%80%BB%E6%95%A3%E6%9E%B6%EF%BC%9F%E5%85%88%E3%80%8C%E5%AE%9A%E4%BD%8D%E3%80%8D%E5%86%8D%E7%B3%BB%EF%BC%8C%E6%89%8B%E6%AE%8B%E4%B9%9F%E8%83%BD%E6%8C%BA%E6%8B%AC">二、蝴蝶结总散架？先「定位」再系，手残也能挺括</a></li>
+<li><a href="#h-%E4%B8%89%E3%80%81%E6%B2%A1%E6%9C%89%E5%90%88%E9%80%82%E7%9B%92%E5%AD%90%E5%88%AB%E7%A1%AC%E5%87%91%EF%BC%9A%E6%97%A7%E7%89%A9%E6%94%B9%E9%80%A0%E6%88%90%E6%9C%89%E8%B4%A8%E6%84%9F%E7%9A%84%E5%8C%85%E8%A3%85">三、没有合适盒子别硬凑：旧物改造成有质感的包装</a></li>
+<li><a href="#h-%E5%9B%9B%E3%80%81%E8%B4%BA%E5%8D%A1%E5%88%AB%E5%8F%AA%E5%86%99%E3%80%8C%E5%9C%A3%E8%AF%9E%E5%BF%AB%E4%B9%90%E3%80%8D%EF%BC%8C%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%86%99%E8%BF%9B%E5%BF%83%E5%9D%8E%E9%87%8C">四、贺卡别只写「圣诞快乐」，一句话写进心坎里</a></li>
+<li><a href="#h-%E4%BA%94%E3%80%81%E6%90%AD%E4%B8%80%E6%9D%9F%E9%B2%9C%E8%8A%B1%E9%80%81%E4%BA%BA%EF%BC%9A%E6%96%9C%E5%89%AA%E3%80%81%E5%8E%BB%E5%8F%B6%E3%80%81%E6%8D%A2%E6%B0%B4%EF%BC%8C%E5%A4%9A%E6%92%91%E4%B8%80%E6%95%B4%E5%91%A8">五、搭一束鲜花送人：斜剪、去叶、换水，多撑一整周</a></li>
+<li><a href="#h-%E5%85%AD%E3%80%81%E6%98%93%E7%A2%8E%E3%80%81%E9%A3%9F%E5%93%81%E3%80%81%E8%B4%B5%E9%87%8D%E7%A4%BC%E7%89%A9%EF%BC%9A%E6%89%93%E5%8C%85%E5%92%8C%E4%BA%A4%E6%8E%A5%E7%9A%84%E4%B8%89%E4%B8%AA%E7%BB%86%E8%8A%82">六、易碎、食品、贵重礼物：打包和交接的三个细节</a></li>
+<li><a href="#h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E%EF%BC%9A%E7%A4%BC%E7%89%A9%E8%B4%B5%E4%B8%8D%E8%B4%B5%E5%9C%A8%E5%BF%83%E6%84%8F%EF%BC%8C%E4%BD%93%E9%9D%A2%E4%B8%8D%E4%BD%93%E9%9D%A2%E5%9C%A8%E7%BB%86%E8%8A%82">写在最后：礼物贵不贵在心意，体面不体面在细节</a></li>
+</ul>
+
+
+
+    
+
+
+    
+
+    
+    </div>    <!-- 阅读统计 -->
+    <div class="reading-stats" id="reading-stats">
+      <span>📝 字数：<strong id="word-count">1,963</strong></span>
+      <span>⏱ 阅读：<strong id="read-time">约 7 分钟</strong></span>
+    </div>
+<div class="post-body" id="post-body">
+<p>&lt;p&gt;一到圣诞、元旦前后，送礼就成了家里最让人犯愁的小事：包装纸铺开一大张，剪了两回还是歪的，边角鼓出一块；好不容易包上，蝴蝶结一提就散，丝带松松垮垮搭在盒子上；想配一束鲜花添点气氛，结果带回家两天就垂头耷脑，花瓣落了一桌。&lt;/p&gt;<br>&lt;p&gt;其实礼物送得体面，靠的从来不是买多贵的纸和缎带，而是几个顺手就能学会的小动作。今天就分享 6 个让包装利落、花束耐看、送礼不慌乱的小妙招，不管是圣诞、新年还是平时的生日，都能直接用上。&lt;/p&gt;</p>
+<h2 id="h-%E4%B8%80%E3%80%81%E5%85%88%E6%8A%8A%E7%BA%B8%E8%A3%81%E5%AF%B9%EF%BC%9A%E8%AE%B0%E4%BD%8F%E4%B8%80%E4%B8%AA%E5%85%AC%E5%BC%8F%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%8D%E5%A4%8D%E5%89%AA">一、先把纸裁对：记住一个公式，不用反复剪</h2>
+<p>很多人包礼物总失败，第一步就出在裁纸上——凭感觉剪，不是短了一截盖不住，就是长了太多叠出皱褶。</p>
+<p>拿一个长方体礼盒来说，先量出长、宽、高（分别记作 L、W、H），再按这个尺寸裁纸：&lt;strong&gt;纸的短边 = H × 2 + W + 4～6 厘米&lt;/strong&gt;，&lt;strong&gt;长边 = H × 2 + L + 6～8 厘米&lt;/strong&gt;。多留出来的几厘米就是折边和重叠的量，既有余量又不会拖出一大坨。</p>
+<p>裁之前把包装纸背面朝上铺平，用直尺压着划一道浅折痕再下剪刀，边就直了；没有裁纸刀，用剪刀沿着折痕慢慢走也一样整齐。裹的时候让盒底朝上，先把两侧纸往中间折，用双面胶固定，再把两端折成「信封角」，压平贴牢——双面胶比透明胶好看得多，不会反光也不会翘边，收礼人拆起来也顺手。</p>
+<p><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=800&q=80" alt="系好丝带的礼物盒" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E4%BA%8C%E3%80%81%E8%9D%B4%E8%9D%B6%E7%BB%93%E6%80%BB%E6%95%A3%E6%9E%B6%EF%BC%9F%E5%85%88%E3%80%8C%E5%AE%9A%E4%BD%8D%E3%80%8D%E5%86%8D%E7%B3%BB%EF%BC%8C%E6%89%8B%E6%AE%8B%E4%B9%9F%E8%83%BD%E6%8C%BA%E6%8B%AC">二、蝴蝶结总散架？先「定位」再系，手残也能挺括</h2>
+<p>丝带一提就歪、蝴蝶结越系越塌，多半是因为它在光滑的包装纸上「站不住」。</p>
+<p>办法很简单：先在盒子正中贴一小条双面胶，把丝带横竖交叉压上去定位，再绕一圈收紧。交叉点按牢之后，打结前在丝带背面贴一截 2 厘米的双面胶，打出来的结就不容易松；捏住结的两只耳朵往外轻轻一拉，用手指把环撑圆，尾部剪成斜口或燕尾形，立刻就有成品感。</p>
+<p>如果实在手生，还有两个更省心的替代法：一是用麻绳绕两圈，打一个最简单的活结，再挂一张小吊牌，朴素又耐看；二是直接买现成的拉花贴或弹力蝴蝶结，往盒盖上一粘，三秒钟搞定，拆礼物时也不会把纸扯得稀烂。记住一条：&lt;strong&gt;丝带宁可略紧，不要松垮&lt;/strong&gt;，紧贴盒面的礼物才显精神。</p>
+<h2 id="h-%E4%B8%89%E3%80%81%E6%B2%A1%E6%9C%89%E5%90%88%E9%80%82%E7%9B%92%E5%AD%90%E5%88%AB%E7%A1%AC%E5%87%91%EF%BC%9A%E6%97%A7%E7%89%A9%E6%94%B9%E9%80%A0%E6%88%90%E6%9C%89%E8%B4%A8%E6%84%9F%E7%9A%84%E5%8C%85%E8%A3%85">三、没有合适盒子别硬凑：旧物改造成有质感的包装</h2>
+<p>买礼物时最怕「东西合适、盒子不合身」，临时找不到包装盒，又不想再跑一趟文具店。</p>
+<p>其实家里随手就有替代品。鞋盒、饼干铁盒、月饼盒擦干净，贴一张素色包装纸或包一块棉布，就是很规整的礼盒；圆形或形状不规则的小物件，可以找一只干净玻璃罐，塞进拉菲草、碎报纸或旧毛衣剪成的小布条当缓冲，盖上盖子系一根麻绳，反而别致。</p>
+<p>更推荐一个零成本又好看的法子——用方巾、旧丝巾或洗干净的纯棉桌布做「布包礼物」：把礼物放中央，四个角对角提起打结，褶皱自然，完全不用胶带，对方还能把布留着再用。深色布配浅色丝带、牛皮纸配红绿麻绳，配色控制在两种以内，哪怕材料最朴素，看上去也干净克制。</p>
+<p><img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800&q=80" alt="包装好的圣诞礼物" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%9B%9B%E3%80%81%E8%B4%BA%E5%8D%A1%E5%88%AB%E5%8F%AA%E5%86%99%E3%80%8C%E5%9C%A3%E8%AF%9E%E5%BF%AB%E4%B9%90%E3%80%8D%EF%BC%8C%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%86%99%E8%BF%9B%E5%BF%83%E5%9D%8E%E9%87%8C">四、贺卡别只写「圣诞快乐」，一句话写进心坎里</h2>
+<p>礼物拆开之后，让人记很久的常常不是东西本身，而是那张小卡片。</p>
+<p>写贺卡不用长篇大论，最打动人的公式是「&lt;strong&gt;一件具体的小事 + 一句祝愿&lt;/strong&gt;」。比如「上次你说熬夜看文档脖子酸，这副护颈就当给自己的提醒，愿你新的一年睡得踏实」，比千篇一律的「节日快乐」有温度得多。给长辈就写身体和作息，给朋友就写一起经历过的那顿饭、那次出行，给同事则简洁得体，不必过分私人。</p>
+<p>两个小细节也别忽略：一是&lt;strong&gt;卡片和礼物分开放&lt;/strong&gt;，别压在盒底或被胶带粘住，让对方第一眼就能看到；二是落款写上日期，过几年翻出来，一眼就知道是哪一年的心意。字写得不漂亮没关系，用自己平时说话的语气写，反而最真。</p>
+<h2 id="h-%E4%BA%94%E3%80%81%E6%90%AD%E4%B8%80%E6%9D%9F%E9%B2%9C%E8%8A%B1%E9%80%81%E4%BA%BA%EF%BC%9A%E6%96%9C%E5%89%AA%E3%80%81%E5%8E%BB%E5%8F%B6%E3%80%81%E6%8D%A2%E6%B0%B4%EF%BC%8C%E5%A4%9A%E6%92%91%E4%B8%80%E6%95%B4%E5%91%A8">五、搭一束鲜花送人：斜剪、去叶、换水，多撑一整周</h2>
+<p>礼物旁插一束小花，气氛立刻不一样，可花买回来没两天就蔫，往往只是三步没做对。</p>
+<p>第一，&lt;strong&gt;到手先斜剪根部 2～3 厘米&lt;/strong&gt;，剪口呈 45°，让花茎吸水面积更大；最好把花头以下泡进水里的叶子全摘掉，叶子浸水会烂、会滋生细菌，是鲜花早衰最常见的原因。第二，花瓶洗净，装三分之二清水，有保鲜剂就按量加，没有也可用一勺白糖加几滴白醋代替，但别加太多，反而容易招微生物。第三，&lt;strong&gt;放在阴凉通风处，避开暖气片、空调出风口和阳光直晒&lt;/strong&gt;，也别挨着苹果、香蕉等水果——它们释放的乙烯会催花凋谢。</p>
+<p>之后每 1～2 天换一次水、顺手再斜剪一小截根部，一束普通康乃馨或洋桔梗通常能精神地开上一周。如果是送人的花束，路上用喷壶往花头轻轻喷点水雾、外面套一层透气的纸，到家再拆开修剪，状态会好很多。</p>
+<p><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80" alt="明亮温暖的鲜花" loading="lazy" onload="this.classList.add('lazy-loaded')" style="max-width:100%;border-radius:12px;margin:1rem 0;opacity:0;transition:opacity .4s" class="lazy-img"></p>
+<h2 id="h-%E5%85%AD%E3%80%81%E6%98%93%E7%A2%8E%E3%80%81%E9%A3%9F%E5%93%81%E3%80%81%E8%B4%B5%E9%87%8D%E7%A4%BC%E7%89%A9%EF%BC%9A%E6%89%93%E5%8C%85%E5%92%8C%E4%BA%A4%E6%8E%A5%E7%9A%84%E4%B8%89%E4%B8%AA%E7%BB%86%E8%8A%82">六、易碎、食品、贵重礼物：打包和交接的三个细节</h2>
+<p>包装好看之外，还有几件「不出问题」的实事要提前想到。</p>
+<p>&lt;strong&gt;易碎品&lt;/strong&gt;：杯子、香薰瓶、玻璃摆件，先用气泡膜或旧毛衣裹两圈，再塞进装满填充物的盒子里，摇一摇听不到响动才算稳妥；盒外贴个「易碎」小标签，搬运的人会多留一份心。&lt;strong&gt;食品礼盒&lt;/strong&gt;：看一眼保质期，尽量留够对方吃完的时间；自制点心要和香皂、樟脑丸这类气味重的东西分开装，也别和生鲜混放，避免串味。&lt;strong&gt;贵重物品&lt;/strong&gt;：保留购买凭证与包装，当面交付、当场确认，寄送则选保价并拍照留底。</p>
+<p>另外，别忘了在礼物角落贴一张小小的姓名条，聚会礼物一多就不会拿错；送人前把自己那份「想说的话」先在心里过一遍，见面时反倒不慌。</p>
+<h2 id="h-%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E%EF%BC%9A%E7%A4%BC%E7%89%A9%E8%B4%B5%E4%B8%8D%E8%B4%B5%E5%9C%A8%E5%BF%83%E6%84%8F%EF%BC%8C%E4%BD%93%E9%9D%A2%E4%B8%8D%E4%BD%93%E9%9D%A2%E5%9C%A8%E7%BB%86%E8%8A%82">写在最后：礼物贵不贵在心意，体面不体面在细节</h2>
+<p>把这 6 招压成一句好记的口诀就是：&lt;strong&gt;按公式裁纸、先定位再系结、没盒子就地改造、贺卡写具体事、鲜花斜剪勤换水、易碎贵重多留一手。&lt;/strong&gt;</p>
+<p>节日的意义从来不在花多少钱，而在于你愿意为对方多花的那几分钟：把褶皱压平，把丝带收紧，把一句话认真写下来。这些不起眼的小动作，会让一份普通的礼物在拆开的那一秒变得不一样。</p>
+<p>愿这个圣诞，你送出的每一份心意都妥帖到达，也愿收到礼物的人，都能被这份认真暖到。</p>
+<div class="share-bar">
+      <span class="share-label">分享到：</span>
+      <button class="share-btn wx" onclick="shareWX()" title="微信分享">💬</button>
+      <button class="share-btn qq" onclick="shareQQ()" title="QQ分享">🐧</button>
+      <button class="share-btn wb" onclick="shareWB()" title="微博分享">📢</button>
+      <button class="share-btn cp" onclick="copyLink()" title="复制链接">🔗</button>
+    </div>
+  
+    <!-- 留言区 -->
+    <div class="comment-section" id="comment-section">
+      <h3>💬 留言区</h3>
+      <div class="comment-form" id="comment-form">
+        <div class="honeypot" aria-hidden="true">
+          <label>网站</label><input type="text" name="website" id="hp-website" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="text" id="c-name" placeholder="你的昵称（必填）" maxlength="30" required>
+        <textarea id="c-text" placeholder="写点什么吧..." maxlength="1000" required></textarea>
+        <button class="comment-submit" onclick="submitComment()">✨ 发布留言</button>
+        <div class="comment-notice">📌 留言会保存在本地浏览器中，仅你可见</div>
+      </div>
+      <div class="comment-list" id="comment-list"></div>
+    </div>
+
+    <div class="back-home" id="back-home">
+      <a href="../">← 返回首页 池帅の亦殿</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ======================== 粒子背景 ========================
+(function(){
+  var canvas = document.getElementById('particles');
+  var ctx = canvas.getContext('2d');
+  var particles = [];
+  var W, H;
+  
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  
+  var SYMBOLS = ['🌸','✨','💖','🌙','⭐','🎀','🍃','💫'];
+  
+  function createParticle(){
+    return {
+      x: Math.random() * W,
+      y: H + 20,
+      symbol: SYMBOLS[Math.floor(Math.random() * SYMBOLS.length)],
+      size: 12 + Math.random() * 18,
+      speed: 0.3 + Math.random() * 0.8,
+      drift: (Math.random() - 0.5) * 0.5,
+      opacity: 0.3 + Math.random() * 0.5,
+      rotation: Math.random() * 360,
+      rotSpeed: (Math.random() - 0.5) * 2
+    };
+  }
+  
+  for(var i = 0; i < 25; i++) particles.push(createParticle());
+  
+  function animate(){
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(function(p){
+      ctx.save();
+      ctx.globalAlpha = p.opacity;
+      ctx.font = p.size + 'px serif';
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation * Math.PI / 180);
+      ctx.fillText(p.symbol, 0, 0);
+      ctx.restore();
+      p.y -= p.speed;
+      p.x += p.drift;
+      p.rotation += p.rotSpeed;
+      if(p.y < -30) Object.assign(p, createParticle());
+    });
+    if(Math.random() < 0.02 && particles.length < 30) particles.push(createParticle());
+    if(particles.length > 30) particles.shift();
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+// ======================== 暗黑模式 ========================
+function toggleDark(){
+  var html = document.documentElement;
+  var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('blog_theme', next);
+}
+(function(){
+  var saved = localStorage.getItem('blog_theme');
+  if(saved) document.documentElement.setAttribute('data-theme', saved);
+})();
+
+// ======================== 分享功能 ========================
+function shareWX(){
+  var qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(location.href);
+  var modal = document.getElementById('wx-share-modal');
+  if(!modal){
+    modal = document.createElement('div');
+    modal.id = 'wx-share-modal';
+    modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:9999;';
+    modal.innerHTML = '<div style="background:#fff;border-radius:16px;padding:2rem;text-align:center;max-width:280px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,.3);">'
+      + '<div style="font-size:2rem;margin-bottom:.5rem">💬</div>'
+      + '<h3 style="color:#07c160;margin-bottom:1rem;font-size:1.1rem">微信扫码分享</h3>'
+      + '<img id="wx-share-qr" style="width:180px;height:180px;border-radius:8px;border:2px solid #eee;" />'
+      + '<p style="margin-top:1rem;color:#888;font-size:.85rem;line-height:1.6">打开微信扫一扫<br>即可分享给好友或朋友圈</p>'
+      + '<button onclick="document.getElementById(\'wx-share-modal\').style.display=\'none\'" style="margin-top:1rem;padding:.5rem 1.5rem;background:#07c160;color:#fff;border:none;border-radius:20px;cursor:pointer;font-size:.9rem">关闭</button>'
+      + '</div>';
+    modal.onclick = function(e){ if(e.target===modal) modal.style.display='none'; };
+    document.body.appendChild(modal);
+  }
+  document.getElementById('wx-share-qr').src = qrUrl;
+  modal.style.display = 'flex';
+}
+function shareQQ(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + url + '&title=' + title + '&summary=&site=%E6%B1%A0%E5%B8%85%E3%81%AE%E4%BA%A6%E6%AE%BF', '_blank', 'width=700,height=600');
+}
+function shareWB(){
+  var url = encodeURIComponent(location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://service.weibo.com/share/share.php?url=' + url + '&title=' + title + '&language=zh_cn', '_blank', 'width=700,height=550');
+}
+function copyLink(){
+  var url = location.origin + location.pathname;
+  var btn = (event && event.currentTarget) || null;
+  function showToast(){
+    if(btn){ var orig=btn.innerHTML; btn.innerHTML='✅'; btn.style.background='#4caf50'; setTimeout(function(){ btn.innerHTML=orig; btn.style.background=''; },2000); }
+    var t=document.createElement('div');
+    t.textContent='🔗 链接已复制！';
+    t.style.cssText='position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.78);color:#fff;padding:.6rem 1.5rem;border-radius:20px;font-size:.9rem;z-index:9999;pointer-events:none;';
+    document.body.appendChild(t);
+    setTimeout(function(){ t.remove(); },2500);
+  }
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(url).then(showToast).catch(function(){
+      try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+    });
+  } else {
+    try{ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast(); }catch(e){}
+  }
+}
+
+// ======================== 代码高亮 ========================
+window.addEventListener('DOMContentLoaded', function(){
+  if(typeof hljs !== 'undefined'){
+    document.querySelectorAll('pre code').forEach(function(b){
+      try{ hljs.highlightElement(b); }catch(e){}
+    });
+  }
+  buildTOC_legacy();
+});
+</script>
+
+<script>
+document.getElementById("post-tags").innerHTML = ["圣诞礼物", "包装技巧", "鲜花养护", "节日仪式感", "生活小妙招"].map(function(t) {
+  return '<span class="tag">' + t + '</span>';
+}).join("");
+</script>
+
+<script>
+// ======================== 文章目录 TOC ========================
+    function buildTOC_legacy() { // 动态重建 TOC - 已修复
+      var body = document.getElementById('post-body');
+      if (!body) return;
+      var headings = body.querySelectorAll('h2, h3');
+      var tocBox = document.getElementById('toc-box');
+      var tocList = document.getElementById('toc-list');
+      if (headings.length < 2) {
+        if (tocBox) tocBox.style.display = 'none';
+        return;
+      }
+      if (tocBox) tocBox.style.display = 'block';
+      tocList.innerHTML = '';
+      for (var i = 0; i < headings.length; i++) {
+        var h = headings[i];
+        var level = h.tagName === 'H3' ? 'toc-h3' : '';
+        var li = document.createElement('li');
+        if (level) li.className = level;
+        var a = document.createElement('a');
+        // 自动生成 ID：如果标题没有 id，从文本内容生成
+        var headingId = h.id;
+        if (!headingId) {
+          headingId = h.textContent.replace(/[^\w\u4e00-\u9fff]/g, '').substring(0, 50);
+          h.id = headingId;
+        }
+        a.href = '#' + headingId;
+        a.textContent = h.textContent;
+        a.onclick = function(e) {
+          e.preventDefault();
+          var targetId = this.getAttribute('href').slice(1);
+          var el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({behavior: 'smooth'});
+          return false;
+        };
+        li.appendChild(a);
+        tocList.appendChild(li);
+      }
+    }
+    
+    // TOC已改为静态HTML
+</script>
+
+<script>
+// ======================== 回到顶部 ========================
+(function backToTop(){
+  var btn = document.getElementById('back-to-top');
+  if(!btn) return;
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      requestAnimationFrame(function(){
+        var y = window.pageYOffset || document.documentElement.scrollTop;
+        if(y > 400){ btn.classList.add('show'); }
+        else { btn.classList.remove('show'); }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+})();
+function scrollToTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+
+// ======================== 图片懒加载 ========================
+(function lazyLoadImgs(){
+  if(!('IntersectionObserver' in window)) return;
+  var imgs = document.querySelectorAll('.post-body img:not(.lazy-img):not(.lazy-loaded)');
+  imgs.forEach(function(img){
+    if(img.src && !img.loading){
+      img.classList.add('lazy-img');
+      img.setAttribute('loading','lazy');
+    }
+  });
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var img = entry.target;
+        if(img.dataset.src){
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+        }
+        img.classList.add('lazy-loaded');
+        img.classList.remove('lazy-img');
+        observer.unobserve(img);
+      }
+    });
+  },{rootMargin:'200px'});
+  document.querySelectorAll('.post-body img[data-src]').forEach(function(img){
+    observer.observe(img);
+  });
+  document.querySelectorAll('.post-body img').forEach(function(img){
+    img.setAttribute('loading','lazy');
+    if(!img.complete){ img.classList.add('lazy-img'); }
+    img.addEventListener('load',function(){ img.classList.add('lazy-loaded'); });
+    if(img.complete){ img.classList.add('lazy-loaded'); }
+  });
+})();
+
+// ======================== 评论/留言系统 ========================
+(function loadComments(){
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var list = document.getElementById('comment-list');
+  if(!list) return;
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var html = '';
+  comments.forEach(function(c){
+    html += '<div class="comment-item"><div class="c-name">' +
+      escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+      '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+  });
+  list.innerHTML = html;
+})();
+
+function submitComment(){
+  var nameEl = document.getElementById('c-name');
+  var textEl = document.getElementById('c-text');
+  var hpEl = document.getElementById('hp-website');
+  if(!nameEl || !textEl) return;
+  if(hpEl && hpEl.value.trim() !== ''){ alert('留言失败，请重试'); return; }
+  var name = nameEl.value.trim();
+  var text = textEl.value.trim();
+  if(!name){ alert('请输入昵称'); nameEl.focus(); return; }
+  if(!text){ alert('请输入留言内容'); textEl.focus(); return; }
+  if(text.length > 1000){ alert('留言内容过长，请控制在1000字以内'); return; }
+  var spamWords = /广告|推广|加微信|加QQ|赚钱|兼职|代购|http|www\./i;
+  if(spamWords.test(text)){ alert('留言内容包含敏感词，请修改后重试'); return; }
+  var key = 'blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'));
+  var comments = [];
+  try{ comments = JSON.parse(localStorage.getItem(key) || '[]'); }
+  catch(e){ comments = []; }
+  var now = new Date();
+  var timeStr = now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate())+' '+
+                pad(now.getHours())+':'+pad(now.getMinutes());
+  comments.push({name:name, text:text, time:timeStr});
+  localStorage.setItem(key, JSON.stringify(comments));
+  nameEl.value = '';
+  textEl.value = '';
+  var list = document.getElementById('comment-list');
+  if(list){
+    var html2 = '';
+    comments.forEach(function(c){
+      html2 += '<div class="comment-item"><div class="c-name">' +
+        escapeHtml(c.name) + '<span class="c-time">' + c.time + '</span></div>' +
+        '<div class="c-text">' + escapeHtml(c.text) + '</div></div>';
+    });
+    list.innerHTML = html2;
+  }
+  alert('留言已保存');
+}
+
+function pad(n){ return n < 10 ? '0' + n : '' + n; }
+function escapeHtml(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+// ======================== 全站备份导出 ========================
+function exportBackup(){
+  try{
+    var data = {
+      title: document.title,
+      url: window.location.href,
+      content: document.getElementById('post-body') ? document.getElementById('post-body').innerHTML : '',
+      timestamp: new Date().toISOString(),
+      comments: JSON.parse(localStorage.getItem('blog_comments_' + (window.location.pathname.replace(/[^a-zA-Z0-9]/g,'_'))) || '[]')
+    };
+    var blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'backup_' + new Date().toISOString().slice(0,10) + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    alert('当前文章备份已导出');
+  } catch(e){ alert('导出失败: ' + e.message); }
+}
+</script>
+
+
+    <!-- 回到顶部 -->
+    <button id="back-to-top" title="回到顶部" onclick="scrollToTop()">⬆</button>
+
+    <!-- 返回文首 -->
+    <button class="to-start-btn" onclick="scrollToTop()" title="返回文章开始">🔝 返回文首</button>
+
+    <!-- 备份按钮 -->
+    <button class="backup-btn" onclick="exportBackup()" title="一键导出全站内容">💾 导出备份</button>
+
+
+</body>
+</html>
